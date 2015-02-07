@@ -3,9 +3,14 @@ Welcome to the qTox wiki!
 
 ## Contributing
 
+There are plenty ways of contributing to qTox. Some of them are:
+* testing
+* translating
+* coding
+
 
 ### TODO list
-For those willing to contribute, there is a list (not done yet) of things that should be fixed/implemented. If you're interested in making some of those things disappear from list, append your name/nick to it, preferably in format:
+For those willing to contribute by coding, there is a list (not complete) of things that should be fixed/implemented. If you're interested in making some of those things disappear from list, append your name/nick to it, preferably in format:
 ```
 * [feature/**fixme**] thing_to_implement; link1, link2, link3_to_more_info    ~ developer WIP, (optional ETA)
 ```
