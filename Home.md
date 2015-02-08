@@ -33,6 +33,7 @@ List is sorted by decreasing importance.
 * [feature] selection of video device(s); [#224](https://github.com/tux3/qTox/issues/224)
 * [feature] button for testing microphone; [#233](https://github.com/tux3/qTox/issues/223)
 * [feature] groupchat peers list in column; [#514](https://github.com/tux3/qTox/issues/514), [#677](https://github.com/tux3/qTox/issues/677)
+* [feature] simultaneous multiple profiles; [#1018](https://github.com/tux3/qTox/issues/1018)
 * [feature] focus in input box after resuming from minimize; [#491](https://github.com/tux3/qTox/issues/491)
 * [**fixme**] qTox disappears when unplug & plug monitor (probably Qt bug); [#518](https://github.com/tux3/qTox/issues/518)
 * [feature] save FR message in history; [#513](https://github.com/tux3/qTox/issues/513)
