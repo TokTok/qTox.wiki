@@ -4,7 +4,12 @@ To make new translation, or update/correct one, you will need ``Qt Linguist`` an
 ##On *nix
 ###If you're just updating:
 run
-``lupdate -pro qtox.pro translations/$LANGUAGE.ts`` ## don't forget to substitute ``$LANGUAGE``.
+```
+touch translations/$LANGUAGE  ## don't forget to substitute $LANGUAGE
+lupdate -pro qtox.pro -ts translations/$LANGUAGE.ts ## don't forget to substitute $LANGUAGE
+## if you're adding new language you have to:
+lupdate -pro qtox.pro -ts translations/$LANGUAGE.ts -target-language ln_NW   # substitute $LANGUAGE and 'ln_NW'
+```
 
 Open updated .ts file in Linguist, translate it, save, commit changes and send pull request.
 
