@@ -1,4 +1,4 @@
-To make new translation, or update/correct one, you will need Qt Linguist and lupdate tools.
+To make new translation, or update/correct one, you will need ``Qt Linguist`` and ``lupdate`` tools.
 
 
 ##On *nix
