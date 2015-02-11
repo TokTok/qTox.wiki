@@ -5,7 +5,7 @@ Welcome to the qTox wiki!
 
 There are plenty ways of contributing to qTox. Some of them are:
 * testing
-* translating
+* [translating](https://github.com/tux3/qTox/wiki/Translating)
 * coding
 
 
