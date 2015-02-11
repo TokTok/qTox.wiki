@@ -5,7 +5,6 @@ To make new translation, or update/correct one, you will need ``Qt Linguist`` an
 ###If you're just updating:
 run
 ```
-touch translations/$LANGUAGE  ## don't forget to substitute $LANGUAGE
 lupdate -pro qtox.pro -ts translations/$LANGUAGE.ts ## don't forget to substitute $LANGUAGE
 ## if you're adding new language you have to:
 lupdate -pro qtox.pro -ts translations/$LANGUAGE.ts -target-language ln_NW   # substitute $LANGUAGE and 'ln_NW'
