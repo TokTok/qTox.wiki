@@ -3,14 +3,11 @@ To make new translation, or update/correct one, you will need ``Qt Linguist`` an
 
 ##On *nix
 ###If you're just updating:
-run
-```
-lupdate -pro qtox.pro -ts translations/$LANGUAGE.ts ## don't forget to substitute $LANGUAGE
-## if you're adding new language you have to:
-lupdate -pro qtox.pro -ts translations/$LANGUAGE.ts -target-language ln_NW   # substitute $LANGUAGE and 'ln_NW'
-```
+run:
 
-Open updated .ts file in Linguist, translate it, save, commit changes and send pull request.
+``lupdate -pro qtox.pro -ts translations/$LANGUAGE.ts ## don't forget to substitute $LANGUAGE``
+
+Open updated .ts file in Qt Linguist, translate it, save, commit changes and send pull request.
 
 
 
@@ -24,3 +21,8 @@ In both of those files search for ``translations`` and add your language. Then p
 
 Search for ``static QStringList locales`` and ``static QStringList langs``  in ``src/widget/form/settings/generalform.cpp``, and modify accordingly.
 
+Now generate new translation file:
+
+``lupdate -pro qtox.pro -ts translations/$LANGUAGE.ts -target-language ln_NW   ## substitute $LANGUAGE and 'ln_NW'``
+
+Open generated .ts file with Qt Linguist, translate it, save, add modified/created files to git, commit, push to github and make pull request.
