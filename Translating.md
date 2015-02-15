@@ -22,3 +22,5 @@ res.qrc
 ```
 In both of those files search for ``translations`` and add your language. Then proceed with steps for updating translation.
 
+Search for ``static QStringList locales`` and ``static QStringList langs``  in ``src/widget/form/settings/generalform.cpp``, and modify accordingly.
+
