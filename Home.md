@@ -22,7 +22,7 @@ List is sorted by decreasing importance.
 
 ----
 
-* [feature] Accessibility support; [#300](https://github.com/tux3/qTox/issues/300)
+* [feature] Accessibility support; [#300](https://github.com/tux3/qTox/issues/300), [#1215](https://github.com/tux3/qTox/issues/1215)
 * [**fixme**] "borked" camera preview; [#495](https://github.com/tux3/qTox/issues/495)
 * [feature] desktop notifications; [#483](https://github.com/tux3/qTox/issues/483)
 * [**fixme**] incoming call bubble truncates translated text; [#1104](https://github.com/tux3/qTox/issues/1104)
