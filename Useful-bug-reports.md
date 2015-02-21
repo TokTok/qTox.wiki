@@ -13,4 +13,4 @@ http://www.chiark.greenend.org.uk/~sgtatham/bugs.html
 * If your English is not very good, you may want to include beside text in English text in your native language, so that someone else could translate it into better English. **Always include text in English**.
 
 ====
-Also, if you think that some information should be included on this page, feel free to either put it in here, or indicate in other way that it should be here.
+If you think that some information should be included on this page, feel free to either put it in here, or indicate in other way that it should be here.
