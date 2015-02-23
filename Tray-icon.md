@@ -17,6 +17,7 @@ Which Tray backend works on which DE/WM.
 | i3 |  | ✔ |  |
 | KDE | ✔ |  |  |
 | Unity | ✗ | ✗ | ✔ |
+| Tint2 |  | ✔ |  |
  *↑ some assembly required*
 
 
