@@ -15,7 +15,8 @@ Which Tray backend works on which DE/WM.
 | Cinnamon |  | ✔ |  |
 | GNOME | ✗ | ✔ |  |
 | i3 |  | ✔ |  |
-| KDE | ✔ |  |  |
+| KDE4 | ✔ |  |  |
+| KDE5 |  | ✗ | ✗ |
 | Unity | ✗ | ✗ | ✔ |
 | Tint2 |  | ✔ |  |
  *↑ some assembly required*
