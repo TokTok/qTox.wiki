@@ -16,6 +16,7 @@ Which Tray backend works on which DE/WM.
 | GNOME | ✗ | ✔ |  |
 | i3 |  | ✔ |  |
 | KDE |  |  |  |
+| Unity | ✗ | ✗ | ✔ |
  *↑ some assembly required*
 
 
