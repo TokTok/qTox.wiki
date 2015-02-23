@@ -26,5 +26,3 @@ Depending on runtime detection and compiled backend support, best tray backend w
 * Unity
 * Status Notifier
 * Qt
-
-with a small exception for KDE5, for which there is no tray (blame KDE5).
