@@ -4,14 +4,14 @@ qTox supports several tray icon backends. Compiling with or without support for 
 
 | Backend | How to disable |
 |---------|----------------|
-| **GTK** (Status Notifier) | ``ENABLE_SYSTRAY_STATUSNOTIFIER_BACKEND=NO`` |
+| **KDE Status Notifier** (requires GTK) | ``ENABLE_SYSTRAY_STATUSNOTIFIER_BACKEND=NO`` |
 | **Qt** | - |
 | **Unity** | ``ENABLE_SYSTRAY_UNITY_BACKEND=NO`` |
 
 Which Tray backend works on which DE/WM.
 
-| DE/WM \ Backend | GTK | Qt | Unity |
-|-----------------|-----|----|-------|
+| DE/WM \ Backend | KDE Status Notifier | Qt | Unity |
+|-----------------|---------------------|----|-------|
 | GNOME | ✗ | ✔ |  |
 | KDE |  |  |  |
  *↑ some assembly required*
