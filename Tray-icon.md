@@ -8,6 +8,15 @@ qTox supports several tray icon backends. Compiling with or without support for 
 | **Qt** | - |
 | **Unity** | ``ENABLE_SYSTRAY_UNITY_BACKEND=NO`` |
 
+Which Tray backend works on which DE/WM.
+
+| DE/WM \ Backend | GTK | Qt | Unity |
+|-----------------|-----|----|-------|
+| GNOME | ✗ | ✔ |  |
+| KDE |  |  |  |
+ *↑ some assembly required*
+
+
 Depending on runtime detection and compiled backend support, best tray backend will be used, in descending order:
 * Unity
 * Status Notifier
