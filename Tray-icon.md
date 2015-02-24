@@ -7,21 +7,23 @@ qTox supports several tray icon backends. Compiling with or without support for 
 | **KDE Status Notifier** (requires GTK) | ``ENABLE_SYSTRAY_STATUSNOTIFIER_BACKEND=NO`` |
 | **Qt** | - |
 | **Unity** | ``ENABLE_SYSTRAY_UNITY_BACKEND=NO`` |
+| **GTK** | ``ENABLE_SYSTRAY_GTK_BACKEND=NO`` |
 
 Which Tray backend works on which DE/WM.
 
-| DE/WM \ Backend | KDE Status Notifier | Qt | Unity |
-|-----------------|---------------------|----|-------|
-| Cinnamon |  | ✔ |  |
-| GNOME | ✗ | ✔ | ~✔[1] |
-| i3 |  | ✔ |  |
-| KDE4 | ✔ | ✔ | ✔ |
-| KDE5 | ✔ | ✗ | ✗ |
-| Unity | ✗ | ✗ | ✔ |
-| Tint2 |  | ✔ |  |
+| DE/WM \ Backend | KDE Status Notifier | Qt | Unity | GTK |
+|-----------------|---------------------|----|-------|-----|
+| Cinnamon | ✗ | ✔ | ✗ | ✗ |
+| GNOME | ✗ | ✔ | ✔[1] |  |
+| i3 | ✗ | ✔ | ✔[1] | ✔ |
+| KDE4 | ✔ | ✔ | ✔[1] | ✔ |
+| KDE5 | ✔ | ✗ | ✗ |  |
+| Unity | ✗ | ✗ | ✔ | ✗ |
+| XFCE |  | ✔ |  | ✔ |
+| Tint2 | ✗ | ✔ | ✔[1] | ✔ |
  *↑ some assembly required*
 
-[1] Works with problems. [#1245](https://github.com/tux3/qTox/issues/1245)
+[1] Works with problems, or limited features. [#1245](https://github.com/tux3/qTox/issues/1245)
 
 
 Depending on runtime detection and compiled backend support, best tray backend will be used, in descending order:
