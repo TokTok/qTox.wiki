@@ -1,5 +1,7 @@
 To make new translation, or update/correct one, you will need ``Qt Linguist`` and ``lupdate`` tools.
 
+Extensive guide: http://qt-project.org/doc/qt-4.8/linguist-translators.html
+
 
 ##On *nix
 ###If you're just updating:
