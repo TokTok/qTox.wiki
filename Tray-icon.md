@@ -14,7 +14,7 @@ Which Tray backend works on which DE/WM.
 | DE/WM \ Backend | KDE Status Notifier | Qt | Unity | GTK |
 |-----------------|---------------------|----|-------|-----|
 | Cinnamon | ✗ | ✔ | ✗ | ✗ |
-| GNOME | ✗ | ✔ | ✔[1] |  |
+| GNOME | ✗ | ✔ | ✔[1] | ✔ |
 | i3 | ✗ | ✔ | ✔[1] | ✔ |
 | KDE4 | ✔ | ✔ | ✔[1] | ✔ |
 | KDE5 | ✔ | ✗ | ✗ |  |
