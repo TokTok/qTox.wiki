@@ -27,6 +27,7 @@ Which Tray backend works on which DE/WM.
 
 
 Depending on runtime detection and compiled backend support, best tray backend will be used, in descending order:
-* Unity
-* Status Notifier
+* Unity (if DE is Unity)
+* GTK (if DE is Gnome, KDE4 or Xfce)
+* Status Notifier (if DE is KDE5)
 * Qt
