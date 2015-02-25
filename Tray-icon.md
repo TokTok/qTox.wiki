@@ -32,6 +32,16 @@ Depending on runtime detection and compiled backend support, best tray backend w
 * Status Notifier (if DE is KDE5)
 * Qt
 
+If you want to test whether different tray backend would work, qTox uses those variables to determine which backend should be used:
+```
+$XDG_CURRENT_DESKTOP
+$KDE_SESSION_VERSION
+```
+To start qTox with Qt backend:<br/>
+```
+$ XDG_CURRENT_DESKTOP="" KDE_SESSION_VERSION="" qtox
+```
+
 ----
 You may wonder why all this mess. As always, there's a simple explanation:<br/>
 ``“<tux3> Because system tray icons are completely broken. Each DE has it's own special way to make them work.”``
