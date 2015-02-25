@@ -31,3 +31,7 @@ Depending on runtime detection and compiled backend support, best tray backend w
 * GTK (if DE is Gnome, KDE4 or Xfce)
 * Status Notifier (if DE is KDE5)
 * Qt
+
+----
+You may wonder why all this mess. As always, there's a simple explanation:<br/>
+``“<tux3> Because system tray icons are completely broken. Each DE has it's own special way to make them work.”``
