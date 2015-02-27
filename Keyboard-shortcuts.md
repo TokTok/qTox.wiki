@@ -3,4 +3,6 @@ Although qTox currently is not usable with just keyboard, many things can be ach
 
 | Shortcut | Action |
 |----------|--------|
-| ``CTRL`` + ``p`` | Push to talk |
+| ``CTRL`` + ``P`` | Push to talk |
+| ``Arrow up`` | Paste last message |
+| ``CTRL`` + ``SHIFT`` + ``L`` | Clear chat |
