@@ -41,7 +41,7 @@ List is sorted by decreasing importance.
 | **fixme** | qTox disappears when unplug & plug monitor (probably Qt bug) | [#518](https://github.com/tux3/qTox/issues/518) ||
 | **fixme** | font rendering issue on windows | [#999](https://github.com/tux3/qTox/issues/999) ||
 | feature | compact chat mode | [#1288](https://github.com/tux3/qTox/issues/1288) ||
-| feature | different sound notifications | [#401](https://github.com/tux3/qTox/issues/401) ||
+| feature | different sound notifications | [#401](https://github.com/tux3/qTox/issues/401) | [~5paceToast](https://github.com/5paceToast/qTox/tree/custom-sound) |
 | feature | Message history with up/down arrow keys in input box | [#310](https://github.com/tux3/qTox/issues/310), [#490](https://github.com/tux3/qTox/issues/490) ||
 | feature | multiple chat windows | [#383](https://github.com/tux3/qTox/issues/383) ||
 | feature | change DPI in settings | [#530](https://github.com/tux3/qTox/issues/530) ||
