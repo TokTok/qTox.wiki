@@ -13,5 +13,46 @@ http://www.chiark.greenend.org.uk/~sgtatham/bugs.html
 ## general tips
 * If your English is not very good, you may want to include beside text in English text in your native language, so that someone else could translate it into better English. **Always include text in English**.
 
+## template
+Use it as whole or only applicable sections when reporting bugs. Don't forget to remove not applicable parts ``;)``
+```
+Description:
+
+Info:
+OS: Win / OS X / Linux (include version and / or distro)
+Hardware: 
+…
+
+Steps to reproduce:
+1. 
+2. 
+3. 
+…
+
+Expected result:
+
+
+What what actually happened:
+
+
+Additional info:
+(links, images, etc go here)
+```
+
+If you're using embedded images, make sure to put description for every image, preferably using format:
+```
+
+====
+++++++++
++IMAGE1+
+++++++++
+↑ *muh image 1*
+
+++++++++
++IMAGE2+
+++++++++
+↑ *muh image 2*
+```
+
 ====
 If you think that some information should be included on this page, feel free to either put it in here, or indicate in other way that it should be here.
