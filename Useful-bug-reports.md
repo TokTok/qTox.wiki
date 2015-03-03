@@ -14,7 +14,7 @@ http://www.chiark.greenend.org.uk/~sgtatham/bugs.html
 * If your English is not very good, you may want to include beside text in English text in your native language, so that someone else could translate it into better English. **Always include text in English**.
 
 ## template
-Use it as whole or only applicable sections when reporting bugs. Don't forget to remove not applicable parts ``;)``
+Use it as whole or only applicable sections when reporting bugs. Don't forget to remove not needed parts ``;)``
 ```
 Description:
 
