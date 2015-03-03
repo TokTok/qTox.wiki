@@ -32,7 +32,7 @@ Steps to reproduce:
 Expected result:
 
 
-What what actually happened:
+What actually happened:
 
 
 Additional info:
