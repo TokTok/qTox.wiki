@@ -23,6 +23,9 @@ OS: Win / OS X / Linux (include version and / or distro)
 Hardware: 
 …
 
+Reproducible: Always / Almost always / Sometimes / Rarely / Couldn't reproduce
+
+
 Steps to reproduce:
 1. 
 2. 
