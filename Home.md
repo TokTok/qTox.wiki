@@ -49,4 +49,5 @@ List is sorted by decreasing importance.
 | **fixme** | audio/video device activation | [#520](https://github.com/tux3/qTox/issues/520), [#524](https://github.com/tux3/qTox/issues/524) ||
 | feature | set name of profile upon creating it | [#536](https://github.com/tux3/qTox/issues/536) ||
 | **fixme** | crash upon pasting monstrous, not sanitized text | [#549](https://github.com/tux3/qTox/issues/549) ||
+| **fixme** | visual glitch with contact list | [#1330](https://github.com/tux3/qTox/issues/1330) ||
 
