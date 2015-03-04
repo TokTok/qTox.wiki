@@ -43,7 +43,7 @@ Additional info:
 (links, images, etc go here)
 ```
 
-If you're using embedded images, make sure to put description for every image, preferably using format:
+If you're using multiple embedded images, make sure to put description for every image, preferably using format:
 ```
 
 ====
