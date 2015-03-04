@@ -32,10 +32,11 @@ Steps to reproduce:
 3. 
 …
 
-Expected result:
+
+What happened:
 
 
-What actually happened:
+What should happen:
 
 
 Additional info:
