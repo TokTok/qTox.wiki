@@ -15,9 +15,12 @@ if ()
 if () {
     1st_line;
     2nd line;
-} else {
+} else if {
     what_if;
-    there_are_more_lines;
+    i_told_you;
+} else {
+    that_there_are;
+    more_lines;
 }
    
 ```
