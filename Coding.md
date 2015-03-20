@@ -1,0 +1,25 @@
+Guidelines for code and contributing it.
+
+## Coding style
+```C
+function()
+{
+    1st_line;
+    2nd_line;
+}
+
+// if / while / for
+if ()
+    1_line;
+
+if () {
+    1st_line;
+    2nd line;
+}
+   
+```
+
+
+## general tips
+* commits should have meaningful descriptions (something like ``fix #123"`` is **not** acceptable, if you want it in your commit put it in lines below)
+* … (WIP)
