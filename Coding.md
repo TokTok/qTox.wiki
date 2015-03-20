@@ -27,5 +27,5 @@ if () {
 E.g. https://github.com/tux3/qTox/blob/master/src/misc/flowlayout.cpp
 
 ## general tips
-* commits should have meaningful descriptions (something like ``fix #123"`` is **not** acceptable, if you want it in your commit put it in lines below)
+* commits should have meaningful descriptions (something like just ``fix #123`` is **not** acceptable, if you want it in your commit put it in lines below)
 * … (WIP)
