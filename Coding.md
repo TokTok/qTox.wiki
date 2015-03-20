@@ -15,6 +15,9 @@ if ()
 if () {
     1st_line;
     2nd line;
+} else {
+    what_if;
+    there_are_more_lines;
 }
    
 ```
