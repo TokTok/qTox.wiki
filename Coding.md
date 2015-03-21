@@ -8,7 +8,7 @@ function()
     2nd_line;
 }
 
-// if / while / for
+// if / while / for / switch
 if ()
     1_line;
 else if ()
@@ -16,6 +16,7 @@ else if ()
 else
     each_statement;
 
+// ↑ note space between last line of conditional code, and code outside of condition
 if ()
 {
     1_line;
