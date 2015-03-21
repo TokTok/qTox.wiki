@@ -14,7 +14,7 @@ if ()
 else if ()
     just_one_line;
 else
-    each_statement;
+    each_condition;
 
 // ↑ note space between last line of conditional code, and code outside of condition
 if ()
