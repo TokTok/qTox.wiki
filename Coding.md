@@ -1,5 +1,7 @@
 Guidelines for code and contributing it.
 
+C++11
+
 ## Coding style
 ```C++
 function()
