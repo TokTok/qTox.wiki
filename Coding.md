@@ -12,17 +12,28 @@ function()
 if ()
     1_line;
 
-if () {
-    1st_line;
-    2nd line;
-} else if {
+if ()
+{
+    1_line;
+}
+else if ()
+{
     what_if;
     i_told_you;
-} else {
+}
+else
+{
     that_there_are;
     more_lines;
 }
-   
+
+QObject* asterisksGoWithTheType;
+uint8_t* array = new uint8_t[count];
+
+QObject notToMentionThatWeUseCamelCase;
+// *camelCase, not CamelCase
+
+
 ```
 E.g. https://github.com/tux3/qTox/blob/master/src/misc/flowlayout.cpp
 
