@@ -11,6 +11,10 @@ function()
 // if / while / for
 if ()
     1_line;
+else if ()
+    just_one_line;
+else
+    each_statement;
 
 if ()
 {
