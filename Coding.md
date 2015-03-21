@@ -35,7 +35,7 @@ QObject* asterisksGoWithTheType;
 uint8_t* array = new uint8_t[count];
 
 QObject notToMentionThatWeUseCamelCase;
-// *camelCase, not CamelCase
+// “// camelCase for variables, CamelCase for classes”
 
 
 ```
