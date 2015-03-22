@@ -4,7 +4,7 @@ Resource: http://wiki.winehq.org/RegressionTesting
 
 I've based steps below on assumption that one did read link above ↑, even though it's not about qTox.
 
-So the differences and generally tips.
+Differences and general tips.
 
 * Provided that you have [needed dependencies](https://github.com/tux3/qTox/blob/master/INSTALL.md#dependencies) all that you need to compile qTox is:
 ```bash
