@@ -31,5 +31,5 @@ $ mkdir -p /tmp/.config/tox && touch /tmp/.config/tox/profile.tox
 ```
 and then make qTox use it when launching from compiled binary:
 ```bash
-$ HOME="/tmp/" ./qtox
+$ HOME="/tmp/" ./qtox -p profile
 ```
