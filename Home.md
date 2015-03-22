@@ -4,7 +4,7 @@ Welcome to the qTox wiki!
 ## Contributing
 
 There are plenty ways of contributing to qTox. Some of them are:
-* testing and [reporting bugs](https://github.com/tux3/qTox/wiki/Useful-bug-reports)
+* [testing](https://github.com/tux3/qTox/wiki/Testing) and [reporting bugs](https://github.com/tux3/qTox/wiki/Useful-bug-reports)
 * [translating](https://github.com/tux3/qTox/wiki/Translating)
 * [coding](https://github.com/tux3/qTox/wiki/Coding)
 
