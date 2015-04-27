@@ -47,5 +47,4 @@ List is sorted by decreasing importance.
 | feature | set qTox's media.role to "phone" to utilize PA's ducking | [#257](https://github.com/tux3/qTox/issues/257) ||
 | **fixme** | audio/video device activation | [#520](https://github.com/tux3/qTox/issues/520), [#524](https://github.com/tux3/qTox/issues/524) ||
 | feature | set name of profile upon creating it | [#536](https://github.com/tux3/qTox/issues/536) ||
-| **fixme** | visual glitch with contact list | [#1330](https://github.com/tux3/qTox/issues/1330) ||
 
