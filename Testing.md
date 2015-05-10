@@ -10,12 +10,12 @@ Differences and general tips.
 ```bash
 $ qmake && make
 ```
-It ↑ will create ``qtox`` binary in your qTox directory. You may want to use more than 1 thread when compiling, e.g. to use 2 threads:
+It ↑ will create ``qtox`` binary in your qTox directory. You may want to use more than 1 core when compiling, e.g. to use 4 threads:
 ```bash
-$ qmake && make -j2
+$ qmake && make -j4
 ```
 
-* For compiling with ccache, you'll need to add ``QMAKE_CXX="ccache g++"`` to your ``qmake`` command, i.e.:
+* For compiling with `ccache`, you'll need to have it properly installed, so `which g++` reports for `ccache` binary or just add `QMAKE_CXX="ccache g++"` to your `qmake` command, i.e.:
 ```bash
 $ qmake QMAKE_CXX="ccache g++"
 ```
