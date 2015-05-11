@@ -27,9 +27,8 @@ List is sorted by decreasing importance.
 | Type | Description | Issue(s) | Developer |
 |------|-------------|----------|-----------|
 | feature | Accessibility support | [#300](https://github.com/tux3/qTox/issues/300), [#1215](https://github.com/tux3/qTox/issues/1215) ||
-| **fixme** | "borked" camera preview | [#495](https://github.com/tux3/qTox/issues/495), [#1240](https://github.com/tux3/qTox/issues/1240)(?) ||
+| **fixme** | "borked" camera preview | [#495](https://github.com/tux3/qTox/issues/495)||
 | feature | desktop notifications | [#483](https://github.com/tux3/qTox/issues/483) ||
-| feature | screenshot button | [#773](https://github.com/tux3/qTox/issues/773) | [TheSpiritXIII](https://github.com/tux3/qTox/pull/1359) [Papierkorb](https://github.com/tux3/qTox/pull/1462) |
 | feature | desktop streaming | [#540](https://github.com/tux3/qTox/issues/540), ~[#773](https://github.com/tux3/qTox/issues/773) ||
 | **fixme** | audio/video sliders don't work | [#527](https://github.com/tux3/qTox/issues/527), [#1074](https://github.com/tux3/qTox/issues/1074), [#768](https://github.com/tux3/qTox/issues/768)(?) ||
 | feature | selection of video device(s) | [#224](https://github.com/tux3/qTox/issues/224) ||
