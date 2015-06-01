@@ -54,6 +54,7 @@ or in short:
 
 ## general tips
 * If your English is not very good, you may want to include beside text in English text in your native language, so that someone else could translate it into better English. **Always include text in English**.
+* Is the EchoBot working ? (add a friend with TOX ID: 76518406F6A9F2217E8DC487CC783C25CC16A15EB36FF32E335A235342C48A39218F515C39A6)
 
 ## template
 Use it as whole or only applicable sections when reporting bugs. Don't forget to remove not needed parts ``;)``
