@@ -9,6 +9,9 @@ http://www.chiark.greenend.org.uk/~sgtatham/bugs.html
 * if it's about problem that involves **hardware**, **include info** about your hardware.
 * include info about your OS. If problem happens across multiple OSes, include that info.
 * include content, or file ``qtox.log``. You'll find it in ``~/.config/tox/`` on UNIX-like OSes, or in ``%APPDATA\tox\`` on Windows. **Don't paste it in issue directly, use pastebin** and provide in issue link to paste/file.
+* Is the EchoBot working?
+ (add a friend with TOX ID: 76518406F6A9F2217E8DC487CC783C25CC16A15EB36FF32E335A235342C48A39218F515C39A6)
+
 
 ### Linux
 If you are using qTox on Linux and your problem involves qTox crashing, most useful info would be to provide backtrace. Providing backtrace once may not be enough, since developer might or might not be able to fix problem at first try.
@@ -54,7 +57,6 @@ or in short:
 
 ## general tips
 * If your English is not very good, you may want to include beside text in English text in your native language, so that someone else could translate it into better English. **Always include text in English**.
-* Is the EchoBot working ? (add a friend with TOX ID: 76518406F6A9F2217E8DC487CC783C25CC16A15EB36FF32E335A235342C48A39218F515C39A6)
 
 ## template
 Use it as whole or only applicable sections when reporting bugs. Don't forget to remove not needed parts ``;)``
