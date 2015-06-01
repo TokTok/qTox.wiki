@@ -2,10 +2,10 @@
 
 - [How to translate - tools](#tools)
 - [How to translate - style](#style)
-    - [Non-translatable stuff](#Non-translatable_stuff)
+    - [Non-translatable stuff](#Non-translatable-stuff)
     - [Most likely shouldn't be translated](#maybe-no-translate)
-    - [General tips and guidelines](#General_tips_and_guidelines)
-  - [Language-specific stuff](#Language-specific_stuff)
+    - [General tips and guidelines](#General-tips-and-guidelines)
+  - [Language-specific stuff](#Language-specific-stuff)
 
 
 ----
