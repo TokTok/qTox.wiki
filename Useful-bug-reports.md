@@ -10,7 +10,7 @@ http://www.chiark.greenend.org.uk/~sgtatham/bugs.html
 * include info about your OS. If problem happens across multiple OSes, include that info.
 * include content, or file ``qtox.log``. You'll find it in ``~/.config/tox/`` on UNIX-like OSes, or in ``%APPDATA\tox\`` on Windows. **Don't paste it in issue directly, use pastebin** and provide in issue link to paste/file.
 * Is the EchoBot working? (working means: EchoBot comes online (green) after 10 sec. to 3 minutes. You can start a voice (or video) call and get everything you say with 1-2 seconds delay back echoed)
- (EchoBot's TOX ID: 76518406F6A9F2217E8DC487CC783C25CC16A15EB36FF32E335A235342C48A39218F515C39A6  - add ID as friend)
+ (EchoBot's TOX ID: https://toxme.se/u/echobot - add ID as friend)
 
 
 ### Linux
