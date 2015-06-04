@@ -60,7 +60,7 @@ You may wonder in what style qTox translation should be done, what to translate 
 <a name="maybe-no-translate" />
 ### Most likely shouldn't be translated:
 * `Nospam` - although if there is a really good equivalent in a language you are translating to, you can translate it. Just make sure to put a note about it in language-specific section of this wiki entry.
-  * `Anti-spam` is the French for `Nospam`
+
 
 ### General tips and guidelines:
 * Translation generally should be kept in a casual way, except for parts that are important - e.g. removing profile, encrypting/decrypting it, etc. Unless it feels unnatural in given language to use informal style in a program, translation shouldn't be stiff.
@@ -70,3 +70,7 @@ You may wonder in what style qTox translation should be done, what to translate 
 
 ## Language-specific stuff
 (not yet done, if you think that you can add subsections here, please do so)
+
+### Français
+
+  * `Anti-spam` is the French for `Nospam`   ← is this ~natural? ~zetok
