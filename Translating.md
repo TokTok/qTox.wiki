@@ -59,7 +59,7 @@ You may wonder in what style qTox translation should be done, what to translate 
 
 <a name="maybe-no-translate" />
 ### Most likely shouldn't be translated:
-* `Nospam` - although if there is a really good equivalent in a language you are translating to, you can translate it. Just make sure to put a note about it in language-specific section of this wiki entry.
+* `NoSpam` - although if there is a really good equivalent in a language you are translating to, you can translate it. Just make sure to put a note about it in language-specific section of this wiki entry.
 
 
 ### General tips and guidelines:
