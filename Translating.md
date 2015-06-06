@@ -6,6 +6,8 @@
     - [Most likely shouldn't be translated](#maybe-no-translate)
     - [General tips and guidelines](#general-tips-and-guidelines)
   - [Language-specific stuff](#language-specific-stuff)
+    - [Español](#español)
+    - [Français](#français)
 
 
 ----
@@ -70,6 +72,52 @@ You may wonder in what style qTox translation should be done, what to translate 
 
 ## Language-specific stuff
 (not yet done, if you think that you can add subsections here, please do so)
+
+### Español
+ 
+#### Qué, qué no y como traducir
+| Ingles | Español | No usar | Notas |
+|:-----------------:|:--------------------:|:----------------:|:---------------------------------------------------------------------------------------------------------:|
+| Directory | Directorio | Carpeta |  |
+| Groupchat | Chat grupal | Chat de grupo |  |
+| Send | Enviar | Mandar |  |
+| Chat | Chat | Conversación | Para "chat" como sustantivo, no verbo |
+| Chat history | Historial de chat | Registro de chat |  |
+| Login screen | Pantalla de inicio | |  |
+| Logout | Cerrar sesión | Desconectar | Para el perfil en uso en qTox |
+| Delete | Eliminar | Suprimir, borrar |  |
+| Status | Estado |  |  |
+| Do you want to... | Deseas... | Quieres... |  |
+| Warning | Advertencia | Aviso |  |
+| Start | Iniciar | Arrancar | "Iniciar qTox", "iniciar el sistema" |
+| Friend | Amigo | Contacto | En el original inglés aun quedan un par de "contacts", que son traducidos de todas maneras a "amigos" |
+| Audio call | Llamada de audio |  |  |
+| Video call | Videollamada | Llamada de vídeo |  |
+| Friend request | Solicitud de amistad |  |  |
+| Mute | Silenciar |  |  |
+| Unmute | Activar sonido | Desilenciar | Lamentablemente "desilenciar" no existe. La palabra correcta, "desenmudecer" es peor que "activar sonido" |
+| Encrypt | Cifrar | Encriptar | "Encriptar", por desgracia, no existe |
+| Encryption | Cifrado | Encriptado |  |
+| Decrypt | Descifrar | Decriptar, Desencriptar |  |
+| Online | Conectado | En linea | Para estados |
+| Offline | Desconectado |  | Para estados |
+| Busy | Ocupado |  | Para estados |
+| Away | Ausente |  | Para estados |
+| Add friend | Agregar amigo | Añadir amigo |  |
+| Nospam | Nospam |  |  |
+ 
+#### Puntuación
+Se usan la puntuación según la norma española. En particular, `¿?` y `¡!`, no sólo `?` y `!`
+ 
+#### Tú/Usted
+Siguiendo la guía oficial de qTox, se tutea al usuario.
+ 
+#### Genero
+De ser posible, usar la tercera persona para evitar nombrar al usuario o sus amigos por un determinado género. De ser necesario, tratar siempre en forma masculina, por ser el neutro de facto. Por favor, no usar @ final para referir ambos sexos. Además de que se ve mal, no soluciona el problema de ser _realmente inclusivo_ (asexuales, etc).
+ 
+#### Dialecto y vocabulario regional
+El español ha de ser neutro. Para las pocas palabras que difieren por región (vídeo/video por ejemplo) pero que tienen que ser usadas en la UI, se preferirá la variante ibérica. En caso de dudas, RAE manda.
+
 
 ### Français
 
