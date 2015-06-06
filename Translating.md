@@ -75,7 +75,7 @@ You may wonder in what style qTox translation should be done, what to translate 
 
 ### Español
  
-#### Qué, qué no y como traducir
+#### Qué, qué no y cómo traducir
 | Ingles | Español | No usar | Notas |
 |:-----------------:|:--------------------:|:----------------:|:---------------------------------------------------------------------------------------------------------:|
 | Directory | Directorio | Carpeta |  |
