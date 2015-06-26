@@ -4,9 +4,10 @@ Welcome to the qTox wiki!
 ## Contributing
 
 There are plenty ways of contributing to qTox. Some of them are:
-* [testing](https://github.com/tux3/qTox/wiki/Testing) and [reporting bugs](https://github.com/tux3/qTox/wiki/Useful-bug-reports)
-* [translating](https://github.com/tux3/qTox/wiki/Translating)
-* [coding](https://github.com/tux3/qTox/wiki/Coding)
+* Fixing [easy](https://github.com/tux3/qTox/labels/easy) issues
+* [Testing](https://github.com/tux3/qTox/wiki/Testing) and [reporting bugs](https://github.com/tux3/qTox/wiki/Useful-bug-reports)
+* [Translating](https://github.com/tux3/qTox/wiki/Translating)
+* [Coding](https://github.com/tux3/qTox/wiki/Coding)
 
 
 ### TODO list
