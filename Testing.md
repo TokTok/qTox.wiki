@@ -1,3 +1,15 @@
+## Audio / Video testing
+Use Echobot for testing audio and video. If you start a voice/video call with Echobot, it will echo back all audio & video you send it with a 1-2 second delay. Echobot's ID can be found at [Toxme](https://toxme.se/u/echobot)
+
+Web-cam simulation (Linux):
+
+Download, compile & install [v4l2loopback](https://github.com/umlaeute/v4l2loopback)
+ (Debian/Ubuntu/Mint: aptitude install v4l2loopback-dkms).
+
+modprobe v4l2loopback max_width=800 max_height=600
+
+ffmpeg -loop 1 -y -i testfile_800x600.png -f v4l2 /dev/video0
+
 ## Regression testing
 
 Resource: http://wiki.winehq.org/RegressionTesting
