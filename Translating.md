@@ -78,33 +78,34 @@ You may wonder in what style qTox translation should be done, what to translate 
 #### Qué, qué no y cómo traducir
 | Ingles | Español | No usar | Notas |
 |:-----------------:|:--------------------:|:----------------:|:---------------------------------------------------------------------------------------------------------:|
-| Directory | Directorio | Carpeta |  |
-| Groupchat | Chat grupal | Chat de grupo |  |
-| Send | Enviar | Mandar |  |
-| Chat | Chat | Conversación | Para "chat" como sustantivo, no verbo |
-| Chat history | Historial de chat | Registro de chat |  |
-| Login screen | Pantalla de inicio | |  |
-| Logout | Cerrar sesión | Desconectar | Para el perfil en uso en qTox |
-| Delete | Eliminar | Suprimir, borrar |  |
-| Status | Estado |  |  |
-| Do you want to... | Deseas... | Quieres... |  |
-| Warning | Advertencia | Aviso |  |
-| Start | Iniciar | Arrancar | "Iniciar qTox", "iniciar el sistema" |
-| Friend | Amigo | Contacto | En el original inglés aun quedan un par de "contacts", que son traducidos de todas maneras a "amigos" |
+| Add friend | Agregar amigo | Añadir amigo |  |
 | Audio call | Llamada de audio |  |  |
-| Video call | Videollamada | Llamada de vídeo |  |
-| Friend request | Solicitud de amistad |  |  |
-| Mute | Silenciar |  |  |
-| Unmute | Activar sonido | Desilenciar | Lamentablemente "desilenciar" no existe. La palabra correcta, "desenmudecer" es peor que "activar sonido" |
+| Away | Ausente |  | Para estados |
+| Busy | Ocupado |  | Para estados |
+| Chat history | Historial de chat | Registro de chat |  |
+| Chat | Chat | Conversación | Para "chat" como sustantivo, no verbo |
+| Circle | Círculo |  |  |
+| Decrypt | Descifrar | Decriptar, Desencriptar |  |
+| Delete | Eliminar | Suprimir, borrar |  |
+| Directory | Directorio | Carpeta |  |
+| Do you want to... | Deseas... | Quieres... |  |
 | Encrypt | Cifrar | Encriptar | "Encriptar", por desgracia, no existe |
 | Encryption | Cifrado | Encriptado |  |
-| Decrypt | Descifrar | Decriptar, Desencriptar |  |
-| Online | Conectado | En linea | Para estados |
-| Offline | Desconectado |  | Para estados |
-| Busy | Ocupado |  | Para estados |
-| Away | Ausente |  | Para estados |
-| Add friend | Agregar amigo | Añadir amigo |  |
+| Friend request | Solicitud de amistad |  |  |
+| Friend | Amigo | Contacto | En el original inglés aun quedan un par de "contacts", que son traducidos de todas maneras a "amigos" |
+| Groupchat | Chat grupal | Chat de grupo |  |
+| Login screen | Pantalla de inicio | |  |
+| Logout | Cerrar sesión | Desconectar | Para el perfil en uso en qTox |
+| Mute | Silenciar |  |  |
 | Nospam | Nospam |  |  |
+| Offline | Desconectado |  | Para estados |
+| Online | Conectado | En linea | Para estados |
+| Send | Enviar | Mandar |  |
+| Start | Iniciar | Arrancar | "Iniciar qTox", "iniciar el sistema" |
+| Status | Estado |  |  |
+| Unmute | Activar sonido | Desilenciar | Lamentablemente "desilenciar" no existe. La palabra correcta, "desenmudecer" es peor que "activar sonido" |
+| Video call | Videollamada | Llamada de vídeo |  |
+| Warning | Advertencia | Aviso |  |
  
 #### Puntuación
 Se usan la puntuación según la norma española. En particular, `¿?` y `¡!`, no sólo `?` y `!`
