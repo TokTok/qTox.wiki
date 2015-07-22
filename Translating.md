@@ -78,7 +78,7 @@ You may wonder in what style qTox translation should be done, what to translate 
 #### Qué, qué no y cómo traducir
 | Ingles | Español | No usar | Notas |
 |:-----------------:|:--------------------:|:----------------:|:---------------------------------------------------------------------------------------------------------:|
-| Add friend | Agregar amigo | Añadir amigo |  |
+| Add | Agregar | Añadir | Add friend, add circle |
 | Audio call | Llamada de audio |  |  |
 | Away | Ausente |  | Para estados |
 | Busy | Ocupado |  | Para estados |
