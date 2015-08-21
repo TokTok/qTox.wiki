@@ -23,7 +23,7 @@ Extensive guide: http://qt-project.org/doc/qt-4.8/linguist-translators.html
 ###If you're just updating:
 run:
 
-``lupdate -pro qtox.pro -ts translations/$LANGUAGE.ts ## don't forget to substitute $LANGUAGE``
+``lupdate -pro qtox.pro -noobsolete -ts translations/$LANGUAGE.ts ## don't forget to substitute $LANGUAGE``
 
 Open updated .ts file in Qt Linguist, translate it, save, commit changes and send pull request.
 
