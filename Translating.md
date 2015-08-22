@@ -36,7 +36,7 @@ Then, to update translation files run:
 
 ``lupdate -pro qtox.pro -ts translations/$LANGUAGE.ts ## don't forget to substitute $LANGUAGE``
 
-Open updated .ts file in Qt Linguist, translate it, save. Then remove obsolete strings:
+Open updated `.ts` file in Qt Linguist, translate it, save. Then remove obsolete strings:
 
 ``lupdate -pro qtox.pro -ts translations/$LANGUAGE.ts -no-obsolete``
 
