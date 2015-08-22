@@ -21,12 +21,26 @@ Extensive guide: http://qt-project.org/doc/qt-4.8/linguist-translators.html
 
 ##On *nix
 ###If you're just updating:
-run:
+If you want to update your local qTox master branch to newest changes in master:
+```bash
+if ! (git fetch original && git rebase original/master master); then
+    git remote add original https://github.com/tux3/qTox.git
+    git fetch original
+    git rebase original/master master
+fi
+```
+This will get changes from `tux3/qTox` and will apply them on top of your local `master` branch. (this probably should be a helper script for anyone wanting to start contributing to qTox without being too familiar with git)
 
-``lupdate -pro qtox.pro -noobsolete -ts translations/$LANGUAGE.ts ## don't forget to substitute $LANGUAGE``
 
-Open updated .ts file in Qt Linguist, translate it, save, commit changes and send pull request.
+Then, to update translation files run:
 
+``lupdate -pro qtox.pro -ts translations/$LANGUAGE.ts ## don't forget to substitute $LANGUAGE``
+
+Open updated .ts file in Qt Linguist, translate it, save. Then remove obsolete strings:
+
+``lupdate -pro qtox.pro -ts translations/$LANGUAGE.ts -no-obsolete``
+
+Finally, commit changes and send pull request.
 
 
 ###If you're adding new translation(s):
