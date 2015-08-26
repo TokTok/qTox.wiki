@@ -85,6 +85,8 @@ Additional info:
 (links, images, etc go here)
 ```
 
+**If your issue includes images, upload them to github.** Don't use imgur, etc.
+
 If you're using multiple embedded images, be sure to include a description for every image, preferably using the following format:
 ```
 ++++++++
