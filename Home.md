@@ -28,11 +28,7 @@ List is sorted by decreasing importance.
 | Type | Description | Issue(s) | Developer |
 |------|-------------|----------|-----------|
 | feature | Accessibility support | [#300](https://github.com/tux3/qTox/issues/300), [#1215](https://github.com/tux3/qTox/issues/1215) ||
-| **fixme** | "borked" camera preview | [#495](https://github.com/tux3/qTox/issues/495)||
 | feature | desktop notifications | [#483](https://github.com/tux3/qTox/issues/483) ||
-| feature | desktop streaming | [#540](https://github.com/tux3/qTox/issues/540), ~[#773](https://github.com/tux3/qTox/issues/773) ||
-| **fixme** | audio/video sliders don't work | [#527](https://github.com/tux3/qTox/issues/527), [#1074](https://github.com/tux3/qTox/issues/1074), [#768](https://github.com/tux3/qTox/issues/768)(?) ||
-| feature | selection of video device(s) | [#224](https://github.com/tux3/qTox/issues/224) ||
 | feature | button for testing microphone | [#233](https://github.com/tux3/qTox/issues/223) ||
 | feature | groupchat peers list in column | [#514](https://github.com/tux3/qTox/issues/514), [#677](https://github.com/tux3/qTox/issues/677) ||
 | feature | simultaneous multiple profiles | [#1018](https://github.com/tux3/qTox/issues/1018) ||
@@ -45,6 +41,4 @@ List is sorted by decreasing importance.
 | feature | multiple chat windows | [#383](https://github.com/tux3/qTox/issues/383) ||
 | feature | change DPI in settings | [#530](https://github.com/tux3/qTox/issues/530) ||
 | feature | set qTox's media.role to "phone" to utilize PA's ducking | [#257](https://github.com/tux3/qTox/issues/257) ||
-| **fixme** | audio/video device activation | [#520](https://github.com/tux3/qTox/issues/520), [#524](https://github.com/tux3/qTox/issues/524) ||
-| feature | set name of profile upon creating it | [#536](https://github.com/tux3/qTox/issues/536) ||
 
