@@ -81,7 +81,7 @@ You may wonder in what style qTox translation should be done, what to translate 
 ### General tips and guidelines:
 * Translation generally should be kept in a casual way, except for parts that are important - e.g. removing profile, encrypting/decrypting it, etc. Unless it feels unnatural in given language to use informal style in a program, translation shouldn't be stiff.
 * English as a source language is missing some stuff, and thus general tip when it comes to translating: **use whatever other stuff is using**. You may not be too sure what does that exactly mean, so there are some examples:
-  - `Friend(s)` - noticed how e.g. facebook is using that term? Use in translation whatever fb uses - after all, people should get stuff they are already familiar with.
+  - `Friend(s)` - noticed how e.g. facebook is using that term? Use in translation whatever fb uses - after all, people should get stuff they are already familiar with. Unless facebook does it horribly wrong, then just use something better `;)`
 
 
 ## Language-specific stuff
@@ -136,4 +136,4 @@ El español ha de ser neutro. Para las pocas palabras que difieren por región (
 
 ### Français
 
-  * `Anti-spam` is the French for `Nospam`   ← is this ~natural? ~zetok
+  * `Anti-spam` is the French for `Nospam`
