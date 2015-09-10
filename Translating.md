@@ -71,7 +71,7 @@ You may wonder in what style qTox translation should be done, what to translate 
 * `Tox ID`
 * `Tox`
 * `qTox`
-* `ToxDNS` - may be otherwise known as `tox1 / tox2 / tox3`
+* `ToxDNS` - may be otherwise known as `tox1 / tox2 / tox3 / toxdns1 / toxdns2 / toxdns3`
 
 <a name="maybe-no-translate" />
 ### Most likely shouldn't be translated:
