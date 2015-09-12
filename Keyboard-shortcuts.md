@@ -7,5 +7,7 @@ Although qTox currently is not usable with just keyboard, many things can be ach
 | ``Arrow up`` | Paste last message |
 | ``CTRL`` + ``SHIFT`` + ``L`` | Clear chat |
 | ``CTRL`` + ``q`` | Quit qTox |
+| `CTRL` + `Page Down` | Switch to the next contact |
+| `CTRL` + `Page Up` | Switch to the previous contact|
 | `CTRL` + `TAB` | Switch to the next contact |
-| `CTRL` + `SHIFT` + `TAB` | Switch to the previous contact
+| `CTRL` + `SHIFT` + `TAB` | Switch to the previous contact|
