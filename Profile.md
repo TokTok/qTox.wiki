@@ -1,0 +1,7 @@
+Located under `~/.config/tox/` on Unix, and in `%APPDATA%\tox\` on Windows.
+
+qTox supports portable mode, which can be enabled in advanced settings.
+Portable mode saves & loads profile & settings from working directory, i.e. from where qTox has been launched.
+
+
+To not lose your profile, you should have backups of your `tox` directory.
