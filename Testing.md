@@ -1,5 +1,5 @@
 ## Audio / Video testing
-Use Echobot for testing audio and video. If you start a voice/video call with Echobot, it will echo back all audio & video you send it with a 1-2 second delay. Echobot's ID can be found at [Toxme](https://toxme.se/u/echobot)
+Use Echobot for testing audio and video. If you start a voice/video call with Echobot, it will echo back all audio & video you send it with a 1-2 second delay. Echobot's ID can be found at [Toxme](https://toxme.io/u/echobot)
 
 Web-cam simulation (Linux):
 
