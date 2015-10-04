@@ -57,4 +57,5 @@ Windows' unbeaten beauty and clarity:
 https://msdn.microsoft.com/en-us/library/windows/desktop/aa365247%28v=vs.85%29.aspx
 
 Symbols that should be forbidden for filenames under Windows:
+
 `<` `>` `:` `"` `/` `\` `|` `?` `*`
