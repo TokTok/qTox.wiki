@@ -47,3 +47,14 @@ E.g. https://github.com/tux3/qTox/blob/master/src/misc/flowlayout.cpp
 ## general tips
 * **descriptive commit messages** are a must, *usually* the longer the better. Only very rarely commit message is too long (something like just ``fix #123`` is **not** acceptable, if you want it in your commit put it in lines below). E.g. https://github.com/tux3/qTox/commit/a8cd541cb516e6aafe01e82db28d03f0515878ed and https://github.com/tux3/qTox/commit/192f1f7d62b3a438cbdb108d03077cc3aa906562 (generally any recent commit by novist)
 * … (WIP)
+
+
+## Limitations
+
+### Filesystem
+Windows' unbeaten beauty and clarity:
+
+https://msdn.microsoft.com/en-us/library/windows/desktop/aa365247%28v=vs.85%29.aspx
+
+Symbols that should be forbidden for filenames under Windows:
+`<` `>` `:` `"` `/` `\` `|` `?` `*`
