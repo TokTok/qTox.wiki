@@ -10,6 +10,9 @@ modprobe v4l2loopback max_width=800 max_height=600
 
 ffmpeg -loop 1 -y -i testfile_800x600.png -f v4l2 /dev/video0
 
+## Gotchas
+If you're using cam under Linux, you may be interested in trying different kernel versions - there already has been a case where changing kernel 3.16 → 4.2 [fixed problem with qTox freezing](https://github.com/tux3/qTox/issues/2353#issuecomment-146786665).
+
 ## Regression testing
 
 Resource: http://wiki.winehq.org/RegressionTesting
