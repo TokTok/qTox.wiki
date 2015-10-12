@@ -62,6 +62,7 @@ When reporting bugs, you may choose to use the following template, either in its
 Brief Description:
 
 Operating System: Windows / OS X / Linux (include version and/or distro)
+qTox version: (shown on `About` page in settings)
 Hardware: 
 …
 
