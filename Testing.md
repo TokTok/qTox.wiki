@@ -1,8 +1,5 @@
 ## Audio / Video testing
-Use Echobot for testing audio and video. If you start a voice/video call with Echobot, it will echo back all audio & video you send it with a 1-2 second delay. Echobot's ID:
-```
-76518406F6A9F2217E8DC487CC783C25CC16A15EB36FF32E335A235342C48A39218F515C39A6
-```
+Use Echobot for testing audio and video. If you start a voice/video call with Echobot, it will echo back all audio & video you send it with a 1-2 second delay. Echobot's ID: ``76518406F6A9F2217E8DC487CC783C25CC16A15EB36FF32E335A235342C48A39218F515C39A6``
 
 Web-cam simulation (Linux):
 
