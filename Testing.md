@@ -1,7 +1,17 @@
 ## Audio / Video testing
 Use Echobot for testing audio and video. If you start a voice/video call with Echobot, it will echo back all audio & video you send it with a 1-2 second delay. Echobot's ID: ``76518406F6A9F2217E8DC487CC783C25CC16A15EB36FF32E335A235342C48A39218F515C39A6``
 
-Web-cam simulation (Linux):
+When writing a bug report about something wrong with camera, include this info:
+```
+lsusb
+lsusb -s 1:6 -v # Replace 1:6 by the correct bus/devnum of the webcam if necessary
+v4l2-ctl --list-devices
+v4l2-ctl --list-formats-ext
+ffmpeg -f v4l2 -list_formats all -i /dev/video0
+```
+
+
+### Web-cam simulation (Linux):
 
 Download, compile & install [v4l2loopback](https://github.com/umlaeute/v4l2loopback)
  (Debian/Ubuntu/Mint: aptitude install v4l2loopback-dkms).
@@ -9,6 +19,8 @@ Download, compile & install [v4l2loopback](https://github.com/umlaeute/v4l2loopb
 modprobe v4l2loopback max_width=800 max_height=600
 
 ffmpeg -loop 1 -y -i testfile_800x600.png -f v4l2 /dev/video0
+
+
 
 ## Gotchas
 If you're using cam under Linux, you may be interested in trying different kernel versions - there already has been a case where changing kernel 3.16 → 4.2 [fixed problem with qTox freezing](https://github.com/tux3/qTox/issues/2353#issuecomment-146786665).
