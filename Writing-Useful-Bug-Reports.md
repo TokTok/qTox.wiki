@@ -28,7 +28,7 @@ To acquire a backtrace, you will need to use [gdb](https://www.gnu.org/software/
 
 ####Acquiring The Backtrace
 
-1. Download a debug build of qTox: [32 bit](https://jenkins.libtoxcore.so/job/qTox-linux-i686-debug/lastSuccessfulBuild/artifact/qt/qtox.xz) or [64 bit](https://jenkins.libtoxcore.so/job/qTox-linux-amd64-debug/lastSuccessfulBuild/artifact/qt/qtox.xz)
+1. ~~Download a debug build of qTox:~~ *no debug builds available currently*
 
 2. Extract the binary:
 
