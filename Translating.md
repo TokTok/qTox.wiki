@@ -32,11 +32,13 @@ fi
 This will get changes from `tux3/qTox` and will apply them on top of your local `master` branch. (this probably should be a helper script for anyone wanting to start contributing to qTox without being too familiar with git)
 
 
-Then, to update translation files run:
+Update translation files:
 
 ``lupdate -pro qtox.pro -ts translations/$LANGUAGE.ts ## don't forget to substitute $LANGUAGE``
 
-Open updated `.ts` file in Qt Linguist, translate it, save. Then remove obsolete strings:
+Open updated `.ts` file in Qt Linguist, translate it, save.
+
+#### Remove obsolete strings:
 
 ``lupdate -pro qtox.pro -ts translations/$LANGUAGE.ts -no-obsolete -locations none``
 
