@@ -107,7 +107,7 @@ If you're using multiple embedded images, be sure to include a description for e
 ##Misc. Troubleshooting
 Some tips for troubleshooting qTox include:
 
-1. Use Echobot for testing audio. If you start a voice/video call with Echobot, it will echo back all audio you send it with a 1-2 second delay. Echobot's ID can be found at [Toxme](https://toxme.se/u/echobot)
+1. Use Echobot for testing audio. If you start a voice/video call with Echobot, it will echo back all audio you send it with a 1-2 second delay. Echobot's ID can be found at [Toxme](https://toxme.io/u/echobot)
 
 ## Reading Material
 If you'd like to read other articles describing methods for writing bug reports, the following list contains a few very good picks:
