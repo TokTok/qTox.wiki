@@ -34,7 +34,7 @@ This will get changes from `tux3/qTox` and will apply them on top of your local 
 
 Update translation files:
 
-``lupdate -pro qtox.pro -ts translations/$LANGUAGE.ts ## don't forget to substitute $LANGUAGE``
+``lupdate -pro qtox.pro -ts translations/$LANGUAGE.ts -locations absolute ## don't forget to substitute $LANGUAGE``
 
 Open updated `.ts` file in Qt Linguist, translate it, save.
 
