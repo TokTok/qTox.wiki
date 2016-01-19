@@ -1,4 +1,4 @@
-Located under `~/.config/tox/` on Unix, and in `%APPDATA%\tox\` on Windows.
+Located under `~/.config/tox/` on Unix, and in `%APPDATA%\tox\` on Windows. (%APPDATA%\Roaming\tox on windows 7)
 
 To open that location, you can click on your avatar, and there click on profile location.
 
