@@ -2,7 +2,7 @@ Located under `~/.config/tox/` on Unix, and in `\%APPDATA%\tox\` on Windows. (`\
 
 To open that location, you can click on your avatar, and there click on profile location.
 
-When copying your profile to a new instance of qTox (be it portable or installed mode), the `%username%.tox` file contains the contact list and is most essential. The `\tox\avatars\` directory can also be moved to the same folder as the new profile location, so to retain the user's avatar as well as those of contacts.
+When copying your profile to a new instance of qTox (be it portable or installed mode), the `%username%.tox` file contains the contact list and is most essential. The `%user%.ini` and `qtox.ini` files contain user-determined configuration data. The `\tox\avatars\` directory can also be moved to the same folder as the new profile location, so to retain the user's avatar as well as those of contacts.
 
 qTox supports portable mode, which can be enabled in advanced settings.
 Portable mode saves & loads profile & settings from working directory, i.e. from where qTox has been launched.
