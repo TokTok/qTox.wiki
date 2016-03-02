@@ -48,7 +48,7 @@ E.g. https://github.com/tux3/qTox/blob/master/src/misc/flowlayout.cpp
 Do not put HTML in UI files, or inside `tr()`. Instead, you can put put it in C++ code in the following way, to make only user-facing text translatable:
 ```c++
 someWidget->setTooltip(
-    QStringLiteral("<html><!-- some HTML text -->) + tr("Translatable text…") + QStringLiteral("</html>");
+    QStringLiteral("<html><!-- some HTML text -->") + tr("Translatable text…") + QStringLiteral("</html>");
 ```
 
 ## general tips
