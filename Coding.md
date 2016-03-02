@@ -44,6 +44,13 @@ QObject notToMentionThatWeUseCamelCase;
 ```
 E.g. https://github.com/tux3/qTox/blob/master/src/misc/flowlayout.cpp
 
+## No translatable HTML tags
+Do not put HTML in UI files, or inside `tr()`. Instead, you can put put it in C++ code in the following way, to make only user-facing text translatable:
+```c++
+someWidget->setTooltip(
+    QStringLiteral("<html><!-- some HTML text -->) + tr("Translatable text…") + QStringLiteral("</html>");
+```
+
 ## general tips
 * **descriptive commit messages** are a must, *usually* the longer the better. Only very rarely commit message is too long (something like just ``fix #123`` is **not** acceptable, if you want it in your commit put it in lines below). E.g. https://github.com/tux3/qTox/commit/a8cd541cb516e6aafe01e82db28d03f0515878ed and https://github.com/tux3/qTox/commit/192f1f7d62b3a438cbdb108d03077cc3aa906562 (generally any recent commit by novist)
 * you may be interested in GPG-signing your commits - if that's the case, you may find ``cd /path/to/qtox && git config --local commit.gpgsign true`` useful
