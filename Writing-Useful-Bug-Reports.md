@@ -59,30 +59,30 @@ To acquire a backtrace, you will need to use [gdb](https://www.gnu.org/software/
 ## Bug Report Template
 When reporting bugs, you may choose to use the following template, either in its entirety, or with non-applicable sections left out.
 ```
-Brief Description:
+Brief description:
 
-Operating System: Windows / OS X / Linux (include version and/or distro)
-qTox version: (shown on `About` page in settings)
+Operating System: Windows / OS X / Linux (include version and/or distro)  
+qTox version: (shown on `About` page in settings)  
 Hardware: 
 …
 
 Reproducible: Always / Almost Always / Sometimes / Rarely / Couldn't Reproduce
 
 
-Steps to reproduce:
-1. 
-2. 
-3. 
+**Steps to reproduce:**  
+1.  
+2.  
+3.  
 …
 
 
-Observed Behavior:
+**Observed Behavior:**  
 
 
-Expected Behavior:
+**Expected Behavior:**  
 
 
-Additional info:
+**Additional info:**  
 (links, images, etc go here)
 ```
 
