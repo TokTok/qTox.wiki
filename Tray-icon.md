@@ -21,12 +21,14 @@ Which Tray backend works on which DE/WM.
 | Unity | ✗ | ✗ | ✔ | ✗ |
 | XFCE |  | ✔ |  | ✔ |
 | Tint2 | ✗ | ✔ | ✔[1] | ✔ |
-| LXQt | ✔ [2] | ✔ |  | ✔ |
+| LXQt | ✔ [2] | ✔ [3] |  | ✔ |
  *↑ some assembly required*
 
 [1] Works with problems, or limited features. [#1245](https://github.com/tux3/qTox/issues/1245)
 
-[2] via lxqt-panel statusnotifier plugin
+[2] via lxqt-panel statusnotifier plugin [#995](https://github.com/lxde/lxqt/issues/995)
+
+[3] via lxqt-panel tray plugin
 
 Depending on runtime detection and compiled backend support, best tray backend will be used, in descending order:
 * Unity (if DE is Unity)
