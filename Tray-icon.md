@@ -24,7 +24,7 @@ Which Tray backend works on which DE/WM.
 | LXQt | ✔ [2] | ✔ |  | ✔ |
  *↑ some assembly required*
 [1] Works with problems, or limited features. [#1245](https://github.com/tux3/qTox/issues/1245)
-[2] via STATUSNOTIFIER_PLUGIN
+[2] via lxqt-panel statusnotifier plugin
 
 Depending on runtime detection and compiled backend support, best tray backend will be used, in descending order:
 * Unity (if DE is Unity)
