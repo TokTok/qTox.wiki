@@ -23,6 +23,7 @@ Which Tray backend works on which DE/WM.
 | Tint2 | ✗ | ✔ | ✔[1] | ✔ |
 | LXQt | ✔ [2] | ✔ |  | ✔ |
  *↑ some assembly required*
+
 [1] Works with problems, or limited features. [#1245](https://github.com/tux3/qTox/issues/1245)
 
 [2] via lxqt-panel statusnotifier plugin
