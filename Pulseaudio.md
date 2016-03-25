@@ -1,4 +1,4 @@
-If you are using openal with pulseaudio support, you can benefit a few useful feature of pulseaudio to improve you call experience.
+If you are using openal with pulseaudio support, you can benefit a few useful feature of pulseaudio to improve you call experience. 
 Put all you tips here!
 
 First, you can list already loaded modules : 
@@ -19,9 +19,20 @@ more informations :
 
 # PulseAudio ducking 
 see #257
-NOT FINISH
+
+NOT WORK! openal seems to be very limited. Even if i set media.role in the code and it seems ok for pulseaudio, it doesnt work.
 
 `pactl load-module module-role-ducking trigger_roles=phone ducking_roles=music,video volume=0`
 
 `PULSE_PROP='media.role=phone' qtox`
 
+# Idea of light integration : 
+
+    #if defined (Q_OS_LINUX)
+        // set a few environment variable to improve pulseaudio integration.
+        // TODO : QT backend and PA only.
+        // see : https://www.freedesktop.org/wiki/Software/PulseAudio/Documentation/Developer/Clients/ApplicationProperties/
+        setenv("PULSE_PROP_application.name", "qTox", 1); // not work.
+        setenv("PULSE_PROP_media.role", "phone", 1); // TODO : add option at least in ini file.
+        setenv("PULSE_PROP_application.icon_name", "qtox", 1);
+    #endif
