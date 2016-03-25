@@ -29,7 +29,13 @@ more informations :
 # PulseAudio ducking 
 see #257
 
-NOT WORK! openal seems to be very limited. Even if i set media.role in the code and it seems ok for pulseaudio, it doesnt work.
+WONT WORK because phonon deprecated shadok machine! openal seems to be very limited. Even if i set media.role in the code and it seems ok for pulseaudio, it doesnt work. Anyway, without the capability of handle differently notification sound and call audio, it won't help.
+
+    <KittyCat> and unfortunately, openal soft has to force the pulseaudio media role to default/empty because Qt/Phonon tries to globally set it such that it hides the streams in pavucontrol
+
+    <KittyCat> pa_proplist_set(prop_filter, PA_PROP_MEDIA_ROLE, NULL, 0);  I set it there, and prop_filter gets passed to pa_stream_new_with_proplist for the playback stream
+
+    <KittyCat> that overrides the env var Phonon sets
 
 `pactl load-module module-role-ducking trigger_roles=phone ducking_roles=music,video volume=0`
 
