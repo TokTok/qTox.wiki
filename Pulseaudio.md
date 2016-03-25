@@ -1,8 +1,8 @@
 If you are using openal with pulseaudio support, you can benefit a few useful feature of pulseaudio to improve you call experience. 
-Put all you tips here!
+Put all your tips here!
 
 Make sure openal uses PA backend. I dont find a way to know that trough openal API or openal-info (?)
-Even the default order or choice seems to differ between version... And you can't fix it per app (?!)
+Even the default order of choice seems to differ between version... And you can't fix it per app (?!)
 
 So you should config it via openal ... configuration file! 
 `echo "drivers=pulse" > ~/.alsoftrc`
