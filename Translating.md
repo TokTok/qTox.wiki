@@ -46,6 +46,9 @@ Open updated `.ts` file in Qt Linguist, translate it, save.
 `lupdate -pro qtox.pro -no-obsolete -locations none -ts translations/$LANGUAGE.ts`
 
 Finally, commit changes and send pull request.
+```
+git commit -a -m "feat(translation): add update language X
+```
 
 
 ###If you're adding new translation(s):
@@ -63,6 +66,9 @@ Now generate new translation file:
 ``lupdate -pro qtox.pro -ts translations/$LANGUAGE.ts -target-language ln_NW   ## substitute $LANGUAGE and 'ln_NW'``
 
 Open generated .ts file with Qt Linguist, translate it, save, add modified/created files to git, commit, push to github and make pull request.
+```
+git commit -a -m "feat(translation): add language X
+```
 
 
 
