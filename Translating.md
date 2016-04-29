@@ -52,6 +52,9 @@ git commit -a -m 'feat(translation): add update language X'
 
 
 ###If you're adding new translation(s):
+
+*Note: if you're not sure how to do things, feel free to [open an issue](https://github.com/tux3/qTox/issues/new) requesting file to translate :)
+
 Files to edit:
 ```
 translations/i18n.pri
