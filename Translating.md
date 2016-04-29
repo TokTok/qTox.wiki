@@ -47,7 +47,7 @@ Open updated `.ts` file in Qt Linguist, translate it, save.
 
 Finally, commit changes and send pull request.
 ```
-git commit -a -m "feat(translation): add update language X
+git commit -a -m 'feat(translation): add update language X'
 ```
 
 
@@ -67,7 +67,7 @@ Now generate new translation file:
 
 Open generated .ts file with Qt Linguist, translate it, save, add modified/created files to git, commit, push to github and make pull request.
 ```
-git commit -a -m "feat(translation): add language X
+git commit -a -m 'feat(translation): add language X'
 ```
 
 
