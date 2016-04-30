@@ -47,5 +47,9 @@ $ XDG_CURRENT_DESKTOP="" KDE_SESSION_VERSION="" qtox
 ```
 
 ----
+
+Elementary OS doesn't support tray: https://github.com/tux3/qTox/issues/3072#issuecomment-215602168
+
+----
 You may wonder why all this mess. As always, there's a simple explanation:<br/>
 ``“<tux3> Because system tray icons are completely broken. Each DE has it's own special way to make them work.”``
