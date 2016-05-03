@@ -27,7 +27,7 @@ If you're using cam under Linux, you may be interested in trying different kerne
 
 ## Regression testing
 
-Resource: http://wiki.winehq.org/RegressionTesting
+Resource: https://wiki.winehq.org/Regression_Testing#Running_the_Bisection
 
 I've based steps below on assumption that one did read link above ↑, even though it's not about qTox.
 
