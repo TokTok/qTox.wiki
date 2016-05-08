@@ -10,7 +10,7 @@ There are plenty ways of contributing to qTox. Some of them are:
 * Have an opinion? Make sure to [voice it in the issues that need it](https://github.com/tux3/qTox/labels/I-feedback-wanted) `:)`
 * Fixing [easy](https://github.com/tux3/qTox/labels/E-easy) issues
 * [Testing](https://github.com/tux3/qTox/wiki/Testing) and [reporting bugs](https://github.com/tux3/qTox/wiki/Writing-Useful-Bug-Reports)
-* [Translating](https://github.com/tux3/qTox/wiki/Translating)
+* [Easy](https://github.com/tux3/qTox/blob/master/translations/README.md) and [manual](https://github.com/tux3/qTox/wiki/Translating) translating
 * [Coding](https://github.com/tux3/qTox/wiki/Coding)
 
 
