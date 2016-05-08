@@ -1,3 +1,5 @@
+It's possible to translate qTox easily with [**Weblate**](https://github.com/tux3/qTox/blob/master/translations/README.md).
+
 # Translating
 
 - [How to translate - tools](#tools)
