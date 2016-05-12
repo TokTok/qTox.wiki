@@ -46,7 +46,7 @@ Open updated `.ts` file in Qt Linguist, translate it, save.
 #### Remove obsolete strings:
 
 ```bash
-lupdate -pro qtox.pro -no-obsolete -locations none -ts translations/$LANGUAGE.ts`
+lupdate -pro qtox.pro -no-obsolete -locations none -ts translations/$LANGUAGE.ts
 ```
 
 Finally, commit changes and send pull request.
@@ -71,7 +71,8 @@ Search for ``static QStringList locales`` and ``static QStringList langs``  in `
 Now generate new translation file:
 
 ```bash
-lupdate -pro qtox.pro -ts translations/$LANGUAGE.ts -target-language ln_NW   ## substitute $LANGUAGE and 'ln_NW'
+lupdate -pro qtox.pro -ts translations/$LANGUAGE.ts -target-language ln_NW  \
+## substitute $LANGUAGE and 'ln_NW'
 ```
 
 Open generated .ts file with Qt Linguist, translate it, save, add modified/created files to git, commit, push to github and make pull request.
