@@ -1,4 +1,4 @@
-Located under `~/.config/tox/` on Unix, in `\%APPDATA%\tox\` on Windows (`\%APPDATA%\Roaming\tox\` on Windows 7 x86), and `~/Library/'Application Support'/Tox/` on OS X.
+Located under `~/.config/tox/` on Unix, in `\%APPDATA%\tox\` on Windows (`\%APPDATA%\Roaming\tox\` on Windows 7 and 10), and `~/Library/'Application Support'/Tox/` on OS X.
 
 To easily open that location, click on your avatar picture, and then in the bottom of the configuration screen, click "Current Profile location: ....."
 
@@ -11,3 +11,5 @@ Portable mode saves & loads profile & settings from the working directory, i.e. 
 To avoid losing your profile, you should *maintain backups of your `tox` directory*. This can be achieved by simple copy or archive, but he program cannot be running while the backup is made. 
 
 The primary `%user%.tox` file can also be exported from the user profile page, by clicking Export.
+
+Restoration of the profile is as easy as replacing the `tox` directory in its original location noted above, before running either the re-installed or portable version of qTox once more.
