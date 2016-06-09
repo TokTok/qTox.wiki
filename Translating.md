@@ -75,6 +75,8 @@ lupdate -pro qtox.pro -ts translations/$LANGUAGE.ts -target-language ln_NW  \
 ## substitute $LANGUAGE and 'ln_NW'
 ```
 
+The last thing is adding language to [translations/README.md](https://github.com/tux3/qTox/blob/master/translations/README.md) and linking to weblate.
+
 Open generated .ts file with Qt Linguist, translate it, save, add modified/created files to git, commit, push to github and make pull request.
 ```
 git commit -a -m 'feat(translation): add language X'
