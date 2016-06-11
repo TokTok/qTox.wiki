@@ -13,7 +13,7 @@ There are plenty ways of contributing to qTox. Some of them are:
 * Fixing [easy](https://github.com/tux3/qTox/labels/E-easy) issues
 * [Testing](https://github.com/tux3/qTox/wiki/Testing) and [reporting bugs](https://github.com/tux3/qTox/wiki/Writing-Useful-Bug-Reports)
 * [Easy](https://github.com/tux3/qTox/blob/master/translations/README.md) and [manual](https://github.com/tux3/qTox/wiki/Translating) translating
-* [Reviewing pull requests](https://github.com/tux3/qTox/pulls) – you don't need to be able to code to do that :wink:
+* [Reviewing and testing pull requests](https://github.com/tux3/qTox/pulls) – you don't need to be able to code to do that :wink:
 * [Coding](https://github.com/tux3/qTox/blob/master/CONTRIBUTING.md#coding-guidelines)
 
 
