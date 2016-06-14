@@ -80,14 +80,18 @@ Please also report problem to your antivirus makers.
 
 ### Ikarus
 
-   * 2016-06-13, reported qTox installer as `Trojan.MSIL.CoinStealer` - [Virus Scan](https://www.virustotal.com/en/file/3ad5b6741982960a1880598b94b9076881318e5556742da2caf16c88b7ef3d3b/analysis/1465817669/)
+   * 2016-06-13, reported qTox installer as `Trojan.MSIL.CoinStealer` - [Virus Scan]
+     (https://www.virustotal.com/en/file/3ad5b6741982960a1880598b94b9076881318e5556742da2caf16c88b7ef3d3b/analysis/1465817669/) -
+     [#3384](https://github.com/tux3/qTox/issues/3384)
 
 [Contact Ikarus](https://www.ikarussecurity.com/contact/)
 
 
 ### Jiangmin
 
-   * 2016-06-13, reported qTox installer as `Trojan.MSIL.axpe` - [Virus Scan](https://www.virustotal.com/en/file/3ad5b6741982960a1880598b94b9076881318e5556742da2caf16c88b7ef3d3b/analysis/1465817669/)
+   * 2016-06-13, reported qTox installer as `Trojan.MSIL.axpe` - [Virus Scan]
+     (https://www.virustotal.com/en/file/3ad5b6741982960a1880598b94b9076881318e5556742da2caf16c88b7ef3d3b/analysis/1465817669/) - 
+     [#3384](https://github.com/tux3/qTox/issues/3384)
 
 [Contact Jiangmin](http://www.jiangmin.com/aboutus/address/) (Email addresses have self-explanatory English names)
 
@@ -133,6 +137,8 @@ Please also report problem to your antivirus makers.
 
 
 ### Zillya
-   * 2016-06-13, reported qTox installer as `Trojan.CoinStealer.Win32.64` - [Virus Scan](https://www.virustotal.com/en/file/3ad5b6741982960a1880598b94b9076881318e5556742da2caf16c88b7ef3d3b/analysis/1465817669/)
+   * 2016-06-13, reported qTox installer as `Trojan.CoinStealer.Win32.64` - [Virus Scan]
+     (https://www.virustotal.com/en/file/3ad5b6741982960a1880598b94b9076881318e5556742da2caf16c88b7ef3d3b/analysis/1465817669/) -
+     [#3384](https://github.com/tux3/qTox/issues/3384)
 
 [Contact Zillya](http://en.zillya.com/support.html)
