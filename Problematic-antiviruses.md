@@ -11,7 +11,7 @@ If your antivirus reports a version of qTox to be infected and this is not on th
 
 ## List of currently problematic antiviruses
 
-As of 2016-06-15 14:14 UTC, Virustotal.com reported all 32 bit, 64 bit, installer, portable, binary and source code versions of qTox for GNU/Linux, OSX and Microsoft Windows available for download in the time window of approximately 1 hour prior the start of the virus scan to be clean by all 54 antivirus engines that Virustotal.com uses, except for the Windows 64 bit installer, which is reported to contain Trojans by the following Antivirus engines:
+On 2016-06-15 14:14 UTC, Virustotal.com reported all 32 bit, 64 bit, installer, portable, binary and source code versions of qTox for GNU/Linux, OSX and Microsoft Windows available for download at that time to be clean by all 54 antivirus engines that Virustotal.com uses, except for the Windows 64 bit installer, which was reported to contain Trojans by the following Antivirus engines:
 
 ### Ikarus
 
