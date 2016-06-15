@@ -18,6 +18,7 @@ As of 2016-06-15 14:14 UTC, Virustotal.com reported all 32 bit, 64 bit, installe
    * 2016-06-15, reported qTox Windows 64bit installer to contain `Trojan.MSIL.CoinStealer` - [Virus Scan]
      (https://www.virustotal.com/en/file/648cf83023eb746dd3662cd6fef6296dc32fb9564b9aab5b29f1d81f2d422dd2/analysis/1465998690/) -
      [#3384](https://github.com/tux3/qTox/issues/3384)
+
 [Contact Ikarus](https://www.ikarussecurity.com/contact/)
    * Contacted on 2016-06-15
 
@@ -27,6 +28,7 @@ As of 2016-06-15 14:14 UTC, Virustotal.com reported all 32 bit, 64 bit, installe
    * 2016-06-15, reported qTox Windows 64bit installer to contain `Trojan.MSIL.axpe` - [Virus Scan]
      (https://www.virustotal.com/en/file/648cf83023eb746dd3662cd6fef6296dc32fb9564b9aab5b29f1d81f2d422dd2/analysis/1465998690/) - 
      [#3384](https://github.com/tux3/qTox/issues/3384)
+
 [Contact Jiangmin](http://www.jiangmin.com/aboutus/address/) (Email addresses have self-explanatory English names)
    * Contacted on 2016-06-15
 
@@ -35,6 +37,7 @@ As of 2016-06-15 14:14 UTC, Virustotal.com reported all 32 bit, 64 bit, installe
    * 2016-06-15, reported qTox Windows 64bit installer to contain `Trojan.CoinStealer.Win32.64` - [Virus Scan]
      (https://www.virustotal.com/en/file/648cf83023eb746dd3662cd6fef6296dc32fb9564b9aab5b29f1d81f2d422dd2/analysis/1465998690/) -
      [#3384](https://github.com/tux3/qTox/issues/3384)
+
 [Contact Zillya](http://en.zillya.com/support.html)
    * Contacted on 2016-06-15
 
