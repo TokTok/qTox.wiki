@@ -20,7 +20,7 @@ On 2016-06-15 14:14 UTC, Virustotal.com reported all 32 bit, 64 bit, installer, 
      [#3384](https://github.com/tux3/qTox/issues/3384)
 
 [Contact Ikarus](https://www.ikarussecurity.com/contact/)
-   * Contacted on 2016-06-15
+   * Contacted on 2016-06-15 by a user and requested review of the case
 
 
 ### Jiangmin
@@ -30,7 +30,7 @@ On 2016-06-15 14:14 UTC, Virustotal.com reported all 32 bit, 64 bit, installer, 
      [#3384](https://github.com/tux3/qTox/issues/3384)
 
 [Contact Jiangmin](http://www.jiangmin.com/aboutus/address/) (Email addresses have self-explanatory English names)
-   * Contacted on 2016-06-15
+   * Contacted on 2016-06-15 by a user and requested review of the case
 
 
 ### Zillya
@@ -39,7 +39,7 @@ On 2016-06-15 14:14 UTC, Virustotal.com reported all 32 bit, 64 bit, installer, 
      [#3384](https://github.com/tux3/qTox/issues/3384)
 
 [Contact Zillya](http://en.zillya.com/support.html)
-   * Contacted on 2016-06-15
+   * Contacted on 2016-06-15 by a user and requested review of the case
 
 ## Archive: Historical list of previously problematic antiviruses
 
