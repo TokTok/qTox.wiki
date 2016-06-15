@@ -1,12 +1,11 @@
-There were / are some antiviruses that mark qTox client as false positive.
+There were / are some antiviruses that mark the qTox client as false positive.
 
 The reasons why some antivirus engines might find qTox code suspicious are discussed [here](https://github.com/qTox/qtox-irc-logs/blob/9a93f7e1c7b2572ed55ccf5aa9fde4e010ff6d58/2016/06/%23qtox_20160613.log.txt#L42,L53).
 
 Please make sure that you did get qTox from one of links in [README.md]
 (https://github.com/tux3/qTox/blob/master/README.md#qtox).
 
-If your antivirus is not on the list, you may want to report it.
-Please also report problem to your antivirus makers.
+If your antivirus reports a version of qTox to be infected and this is not on the list, you may want to report it here. Please also report the problem to your antivirus producer.
 
 
 
