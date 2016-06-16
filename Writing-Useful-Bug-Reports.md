@@ -11,7 +11,7 @@ A good bug report must include the following four things:
 
 3. **The observed behavior of the application**: This is also important, since it’s possible that following your steps on a different system doesn’t reproduce the issue.
 
-    * Include the data found in your qtox.log file. You can find the log in ``~/.cache/qTox/`` on UNIX-like platforms, and in ``%APPDATA\tox\`` on Windows. Do not paste the log directly into the report. Post it somewhere else (e.g. [Gist](https://gist.github.com/) or [Pastebin](http://pastebin.com/)) and link to it.
+    * Include the data found in your qtox.log file. You can find the log in ``~/.cache/Tox/qTox/`` on UNIX-like platforms, and in ``%APPDATA\tox\`` on Windows. Do not paste the log directly into the report. Post it somewhere else (e.g. [Gist](https://gist.github.com/) or [Pastebin](http://pastebin.com/)) and link to it.
 
 4. **Information about your environment/platform**
 
