@@ -33,7 +33,7 @@ On 2016-06-15 13:51 UTC, Virustotal.com reported all 32 bit, 64 bit, installer, 
  
 ## Archive: Historical list of previously problematic antiviruses
 
-The following antivirus engines have reported findings in one or more versions of qTox at some point in the past:
+The following antivirus engines have had reported findings / false positives in one or more versions of qTox at some point in the past but do not anymore today for any version of qTox:
 
 ### Ad-Aware
 
