@@ -40,10 +40,13 @@ On 2016-06-15 14:14 UTC, Virustotal.com reported all 32 bit, 64 bit, installer, 
 
 [Contact Zillya](http://en.zillya.com/support.html)
    * Contacted on 2016-06-15 by a user and requested review of the case
-
+ 
+ 
+ 
+ 
 ## Archive: Historical list of previously problematic antiviruses
 
-The following antivirus engines have reported findings in one or more versions of qTox in the past:
+The following antivirus engines have reported findings in one or more versions of qTox at some point in the past:
 
 ### Ad-Aware
 
