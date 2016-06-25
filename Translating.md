@@ -61,6 +61,7 @@ git commit -a -m 'feat(translation): add update language X'
 
 Files to edit:
 ```
+translations/README.md
 translations/i18n.pri
 res.qrc
 ```
