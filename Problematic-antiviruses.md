@@ -11,7 +11,7 @@ If your antivirus reports a version of qTox to be infected and this is not on th
 
 ## List of currently problematic antiviruses
 
-On 2016-06-15 13:51 UTC, Virustotal.com reported all 32 bit, 64 bit, installer, portable, binary and source code versions of qTox for GNU/Linux, OSX and Microsoft Windows available for download at that time to be clean by all 54 (update 2016-06-22: 55) antivirus engines that Virustotal.com uses, except for the Windows 64 bit installer, which was reported to contain Trojans by the following 3 (updated 2016-06-17: 2; updated 2016-06-22: 1) Antivirus engines:
+On 2016-06-15 13:51 UTC, Virustotal.com reported all 32 bit, 64 bit, installer, portable, binary and source code versions of qTox for GNU/Linux, OSX and Microsoft Windows available for download at that time to be clean by all 54 (update 2016-06-22: 55) antivirus engines that Virustotal.com uses, except for the Windows 64 bit installer, which was reported to contain Trojans by the following 3 (updated 2016-06-28: 2) Antivirus engines:
 
 ### Jiangmin
 
@@ -21,7 +21,12 @@ On 2016-06-15 13:51 UTC, Virustotal.com reported all 32 bit, 64 bit, installer, 
 
 [Contact Jiangmin](http://www.jiangmin.com/aboutus/address/) (Email addresses have self-explanatory English names)
    * Contacted on 2016-06-15 by a user and requested review of the case
- 
+
+### Qihoo-360
+
+   * 2016-06-28, reported qTox Windows 64bit installer to contain `HEUR/QVM20.1.0000.Malware.Gen ` - [Virus Scan]
+     (https://www.virustotal.com/en/file/3fa85607c06c2b52686c992b23c6f010d4720015486c67b2f545b708ce03d2cb/analysis/1467110234/)
+
 ## Archive: Historical list of previously problematic antiviruses
 
 The following antivirus engines have had reported findings / false positives in one or more versions of qTox at some point in the past but do not anymore today for any version of qTox:
