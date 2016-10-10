@@ -3,6 +3,7 @@ Welcome to the qTox wiki!
 ## For users
 * [Wondering about profile? Perhaps want to back it up?](https://github.com/tux3/qTox/wiki/Profile)
 * [User Manual](https://github.com/tux3/qTox/blob/master/doc/user_manual_en.md)
+* [FAQ](https://github.com/qTox/qTox/wiki/FAQ)
 
 ## Contributing
 
