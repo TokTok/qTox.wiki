@@ -1,5 +1,22 @@
 # Frequently Asked Questions
 
+
+### Can a profile be automatically loaded if it's password-protected?
+
+##### Short answer: no.
+
+##### Longer answer:
+
+Password protection in qTox, as opposed to variety of other software that claims to be "secure" actually does provide fairly strong guarantees that your data is secure. If you're using password, your data is encrypted before writing it to disk, and decrypted when you type in your password. Only person who knows the password can get to know what your data is.
+
+So the guarantee is that as long as the only person knowing your password is you, your data is known only to you (but whatever text you've sent to your friends is also known to them ;P ).
+
+Automatically loading an encrypted profile would require writing down the plaintext password somewhere on your disk, which would result in the guarantee being nullified – now the only requirement would be just having an access to the storage, which doesn't differ from having a non-encrypted profile. At which point having a password in the first place is unnecessary.
+
+So if there's no difference between having a profile without password-protection and password-"protected" profile that has password written down somewhere, qTox does the only sane thing and simply doesn't offer a way to nullify strong guarantees about security.
+
+If you want automatically loaded profile, it conflicts with security – you can't have both. Either explicitly remove the password (in which case you know well that there's no security to be expected), or keep the password and security it provides.
+
 ### `qTox couldn't open your chat logs, they will be disabled.`
 
 Most likely you're missing `SQLite`/`SQLCipher` dependencies.
