@@ -17,6 +17,11 @@ So if there's no difference between having a profile without password-protection
 
 If you want automatically loaded profile, it conflicts with security – you can't have both. Either explicitly remove the password (in which case you know well that there's no security to be expected), or keep the password and security it provides.
 
+### How to merge two profiles of the same ID (synchronize contacts and history)?
+
+Contacts sync: https://github.com/qTox/qTox/issues/3408
+
+
 ### `qTox couldn't open your chat logs, they will be disabled.`
 
 Most likely you're missing `SQLite`/`SQLCipher` dependencies.
