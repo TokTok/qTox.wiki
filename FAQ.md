@@ -35,12 +35,17 @@ Explanation: Sometimes you will have a router or some other network device which
 does not want to work well with qTox. In fact, it may outright refuse to work at
 all, “dying” at your hands.
 
-> <irungentoo> the routers dieing is caused by too many connections
-> <irungentoo> some idiotic routers treat one UDP packet sent to an ip/port as one connection
-> <irungentoo> and keep track of it
+> `<irungentoo> the routers dieing is caused by too many connections`
+>
+> `<irungentoo> some idiotic routers treat one UDP packet sent to an ip/port as one connection`
+>
+> `<irungentoo> and keep track of it`
+>
 > .
 > .
-> <irungentoo> and the reason why hole punching doesn't work very well on newer routers
+>
+> `<irungentoo> and the reason why hole punching doesn't work very well on newer routers`
+
 
 There isn't a lot that could be done about it, but there is a workaround - you
 can disable UDP in qTox and see whether it would help.
