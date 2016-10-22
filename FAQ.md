@@ -79,7 +79,7 @@ Supporting more than one IM protocol is opposite of that. It doesn't just
 enlarge attack surface, it adds entirely new (big!) attack surfaces.
 
 Thus the simplest solution when it comes to security and supporting multiple
-protocols is simply: *Don't*.
+protocols is simply: *`don't`*.
 
 And qTox does just that: it doesn't support protocols other than Tox.
 
