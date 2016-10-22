@@ -84,8 +84,8 @@ protocols is simply: *`don't`*.
 And qTox does just that: it doesn't support protocols other than Tox.
 
 Supporting only one protocol allows full focus on it, which means that eventual
-problems are more likely to found & fixed faster. It also helps to prevent bugs
-landing in code in the first place.
+problems are more likely to be found & fixed faster. Full focus on one protocol
+helps prevent bugs landing in code in the first place.
 
 It's also good to keep in mind that interface exposed to qTox client by
 `toxcore` library is really nice (aka as idiot-proof as possible), which further
