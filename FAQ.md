@@ -7,15 +7,31 @@
 
 ##### Longer answer:
 
-Password protection in qTox, as opposed to variety of other software that claims to be "secure" actually does provide fairly strong guarantees that your data is secure. If you're using password, your data is encrypted before writing it to disk, and decrypted when you type in your password. Only person who knows the password can get to know what your data is.
+Password protection in qTox, as opposed to variety of other software that claims
+to be "secure" actually does provide fairly strong guarantees that your data is
+secure. If you're using a password, your data is encrypted before writing it to
+disk, and decrypted when you type in your password. Only person who knows the
+password can get to know what your data is.
 
-So the guarantee is that as long as the only person knowing your password is you, your data is known only to you (but whatever text you've sent to your friends is also known to them ;P ).
+So the guarantee is that as long as the only person knowing your password is
+you, your data is known only to you (but whatever text you've sent to your
+friends is also known to them ;P ).
 
-Automatically loading an encrypted profile would require writing down the plaintext password somewhere on your disk, which would result in the guarantee being nullified – now the only requirement would be just having an access to the storage, which doesn't differ from having a non-encrypted profile. At which point having a password in the first place is unnecessary.
+Automatically loading an encrypted profile would require writing down the
+plaintext password somewhere on your disk, which would result in the guarantee
+being nullified – now the only requirement would be just having an access to the
+storage, which doesn't differ from having a non-encrypted profile. At which
+point having a password in the first place is unnecessary.
 
-So if there's no difference between having a profile without password-protection and password-"protected" profile that has password written down somewhere, qTox does the only sane thing and simply doesn't offer a way to nullify strong guarantees about security.
+So if there's no difference between having a profile without password-protection
+and password-"protected" profile that has password written down somewhere, qTox
+does the only sane thing and simply doesn't offer a way to nullify strong
+guarantees about security.
 
-If you want automatically loaded profile, it conflicts with security – you can't have both. Either explicitly remove the password (in which case you know well that there's no security to be expected), or keep the password and security it provides.
+If you want automatically loaded profile, it conflicts with security – you can't
+have both. Either explicitly remove the password (in which case you know well
+that there's no security to be expected), or keep the password and security it
+provides.
 
 ### How to merge two profiles of the same ID (synchronize contacts and history)?
 
@@ -49,4 +65,30 @@ all, “dying” at your hands.
 
 There isn't a lot that could be done about it, but there is a workaround - you
 can disable UDP in qTox and see whether it would help.
+
+### Support for other instant messaging protocols
+
+##### Short answer: no.
+
+##### Longer answer:
+
+One of key things in making software secure is keeping attack surface as small
+as possible.
+
+Supporting more than one IM protocol is opposite of that. It doesn't just
+enlarge attack surface, it adds entirely new (big!) attack surfaces.
+
+Thus the simplest solution when it comes to security and supporting multiple
+protocols is simply: *Don't*.
+
+And qTox does just that: it doesn't support protocols other than Tox.
+
+Supporting only one protocol allows full focus on it, which means that eventual
+problems are more likely to found & fixed faster. It also helps to prevent bugs
+landing in code in the first place.
+
+It's also good to keep in mind that interface exposed to qTox client by
+`toxcore` library is really nice (aka as idiot-proof as possible), which further
+lowers risk of something being done wrong. This is rarely (if ever) the case for
+other protocols.
 
