@@ -28,33 +28,28 @@ To acquire a backtrace, you will need to use [gdb](https://www.gnu.org/software/
 
 ####Acquiring The Backtrace
 
-1. ~~Download a debug build of qTox:~~ *no debug builds available currently*
+1. Install `qtox-dbg` package if you have installed `qtox`, or `qtox-alpha-dbg`
+   if you have installed `qtox-alpha`.
+1. Execute qTox under gdb:
+   
+   `$ gdb qtox`
+1. When the gdb prompt appears, run qTox and make it crash:
+   
+   `(gdb) run`
+1. When qTox crashes, return to the gdb prompt to acquire a backtrace:
+   
+   `(gdb) backtrace`
+1. If you want to collect info about all running threads:
+   
+   `(gdb) thread apply all backtrace full`
+   
+1. Paste the backtrace somewhere (e.g. [Gist](https://gist.github.com/) or
+   [Pastebin](http://pastebin.com/)), and provide a link to it in your bug
+   report.
+1. After you finish working with gdb, you may close it:
+   
+   `(gdb) quit`
 
-2. Extract the binary:
-
-    `$ unxz qtox.xz`
-
-3. Execute the binary under gdb:
-
-    `$ gdb ./qtox`
-
-4. When the gdb prompt appears, run qTox and make it crash:
-
-    `(gdb) run`
-
-5. When qTox crashes, return to the gdb prompt to acquire a backtrace:
-
-    `(gdb) backtrace`
-
-6. If you want to collect info about all running threads:
-
-    `(gdb) thread apply all backtrace full`
-
-7. Paste the backtrace somewhere (e.g. [Gist](https://gist.github.com/) or [Pastebin](http://pastebin.com/)), and provide a link to it in your bug report.
-
-8. After you finish working with gdb, you may close it:
-
-    `(gdb) quit`
 
 ## Bug Report Template
 When reporting bugs, you may choose to use the following template, either in its entirety, or with non-applicable sections left out.
