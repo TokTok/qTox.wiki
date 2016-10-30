@@ -1,6 +1,18 @@
 # Frequently Asked Questions
 
 
+### Boxes instead of the text ("tofu")
+
+If the text/emoticons are displayed as blank boxes (so called "tofu"), your
+system is missing fonts.
+
+Download and install
+~~Botnet~~[Google Noto Fonts](https://www.google.com/get/noto/) to fix that.
+
+Downloading 0.5 GB of fonts quite well explains why qTox can't just bundle all
+fonts required to properly support whole Unicode.
+
+
 ### Can a profile be automatically loaded if it's password-protected?
 
 ##### Short answer: no.
