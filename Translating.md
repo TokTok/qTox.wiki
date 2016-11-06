@@ -1,4 +1,4 @@
-It's possible to translate qTox easily with [**Weblate**](https://github.com/tux3/qTox/blob/master/translations/README.md).
+It's possible to translate qTox easily with [**Weblate**](https://github.com/qTox/qTox/blob/master/translations/README.md).
 
 # Translating
 
@@ -26,12 +26,12 @@ Extensive guide: http://qt-project.org/doc/qt-4.8/linguist-translators.html
 If you want to update your local qTox master branch to newest changes in master:
 ```bash
 if ! (git fetch original && git rebase original/master master); then
-    git remote add original https://github.com/tux3/qTox.git
+    git remote add original https://github.com/qTox/qTox.git
     git fetch original
     git rebase original/master master
 fi
 ```
-This will get changes from `tux3/qTox` and will apply them on top of your local `master` branch. (this probably should be a helper script for anyone wanting to start contributing to qTox without being too familiar with git)
+This will get changes from `qTox/qTox` and will apply them on top of your local `master` branch. (this probably should be a helper script for anyone wanting to start contributing to qTox without being too familiar with git)
 
 
 Update translation files:
@@ -57,7 +57,7 @@ git commit -a -m 'feat(translation): add update language X'
 
 ###If you're adding new translation(s):
 
-*Note: if you're not sure how to do things, feel free to [open an issue](https://github.com/tux3/qTox/issues/new) requesting file to translate* :)
+*Note: if you're not sure how to do things, feel free to [open an issue](https://github.com/qTox/qTox/issues/new) requesting file to translate* :)
 
 Files to edit:
 ```
@@ -76,7 +76,7 @@ lupdate -pro qtox.pro -ts translations/$LANGUAGE.ts -target-language ln_NW  \
 ## substitute $LANGUAGE and 'ln_NW'
 ```
 
-The last thing is adding language to [translations/README.md](https://github.com/tux3/qTox/blob/master/translations/README.md) and linking to weblate.
+The last thing is adding language to [translations/README.md](https://github.com/qTox/qTox/blob/master/translations/README.md) and linking to weblate.
 
 Open generated .ts file with Qt Linguist, translate it, save, add modified/created files to git, commit, push to github and make pull request.
 ```
