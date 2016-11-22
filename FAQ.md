@@ -45,6 +45,17 @@ have both. Either explicitly remove the password (in which case you know well
 that there's no security to be expected), or keep the password and security it
 provides.
 
+### High-DPI support
+
+There are some Qt docs on that, although if your qTox is built against an old
+Qt version (before 5.6) those might not apply/be helpful.
+
+Docs:
+
+* https://blog.qt.io/blog/2016/01/26/high-dpi-support-in-qt-5-6/
+* https://doc.qt.io/qt-5/highdpi.html
+
+
 ### How to merge two profiles of the same ID (synchronize contacts and history)?
 
 Contacts sync: https://github.com/qTox/qTox/issues/3408
