@@ -14,4 +14,4 @@ Important note: if you have installed the Optimus-related 'bumblebee' package fr
     $ apt-get download libvdpau-dev
     # dpkg --force-all -i libvdpau-dev_0.8-3+deb8u2_amd64.deb
 
-After successfully installing all the dependencies, use [the main build instructions](https://github.com/qTox/qTox/blob/master/INSTALL.md#ffmpeg) to compile FFmpeg and then finish building qTox 1.7.0 from source.
+After successfully installing all the dependencies, use [the main build instructions](https://github.com/qTox/qTox/blob/master/INSTALL.md#ffmpeg) to compile FFmpeg and then finish building qTox 1.7.0.
