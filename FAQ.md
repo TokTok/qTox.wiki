@@ -19,11 +19,11 @@ fonts required to properly support whole Unicode.
 
 ##### Longer answer:
 
-Password protection in qTox, as opposed to variety of other software that claims
-to be "secure" actually does provide fairly strong guarantees that your data is
-secure. If you're using a password, your data is encrypted before writing it to
-disk, and decrypted when you type in your password. Only person who knows the
-password can get to know what your data is.
+Password protection in qTox, as opposed to variety of other software that
+claims to be "secure" actually does provide fairly strong guarantees that your
+data is secure. If you're using a password, your data is encrypted before
+writing it to disk, and decrypted when you type in your password.  Only person
+who knows the password can get to know what your data is.
 
 So the guarantee is that as long as the only person knowing your password is
 you, your data is known only to you (but whatever text you've sent to your
@@ -35,10 +35,10 @@ being nullified – now the only requirement would be just having an access to t
 storage, which doesn't differ from having a non-encrypted profile. At which
 point having a password in the first place is unnecessary.
 
-So if there's no difference between having a profile without password-protection
-and password-"protected" profile that has password written down somewhere, qTox
-does the only sane thing and simply doesn't offer a way to nullify strong
-guarantees about security.
+So if there's no difference between having a profile without
+password-protection and password-"protected" profile that has password written
+down somewhere, qTox does the only sane thing and simply doesn't offer a way to
+nullify strong guarantees about security.
 
 If you want automatically loaded profile, it conflicts with security – you can't
 have both. Either explicitly remove the password (in which case you know well
@@ -64,6 +64,19 @@ Contacts sync: https://github.com/qTox/qTox/issues/3408
 ### `qTox couldn't open your chat logs, they will be disabled.`
 
 Most likely you're missing `SQLite`/`SQLCipher` dependencies.
+
+
+### Network usage
+
+> Network is being continuously used while I'm not doing anything, why?
+
+qTox is P2P – it needs to search, connect to, and maintain the connection to
+the friends and other network nodes all the time in order to stay online. This
+generates network traffic. The more friends you have, the bigger network usage.
+
+Networking is managed by `toxcore` library, and eventual improvements to qTox's
+network usage depend on `toxcore` development.
+
 
 
 ### Why is qTox killing my internet connection?
