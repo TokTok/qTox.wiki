@@ -54,6 +54,7 @@ The following antivirus engines have had reported findings / false positives in 
 ### Avira
 
   * 2015-03-20, reported qTox update as `TR/Crypt.XPACK.Gen2`
+  * 2017-03-28, detects openal containing `TR/Agent.eweqd` while compiling (which causes compilation to fail as it subsequently blocks access to the respective binary files)
 
 
 [Contact Avira](https://www.avira.com/en/contact)
