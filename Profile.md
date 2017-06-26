@@ -7,7 +7,7 @@ When copying your profile to a new instance of qTox (be it portable or installed
 qTox supports portable mode, which can be enabled in advanced settings.
 Portable mode saves & loads profile & settings from the working directory, i.e. from where qTox has been launched.
 
-To avoid losing your profile, you should *maintain backups of your `tox` directory*. This can be achieved by simple copy or archive, but he program cannot be running while the backup is made. 
+To avoid losing your profile, you should *maintain backups of your `tox` directory*. This can be achieved by simple copy or archive, but the program cannot be running while the backup is made. 
 
 The primary `%user%.tox` file can also be exported from the user [profile page](https://github.com/tux3/qTox/blob/master/doc/user_manual_en.md#user-profile), by clicking Export.
 
