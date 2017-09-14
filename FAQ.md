@@ -128,3 +128,8 @@ It's also good to keep in mind that interface exposed to qTox client by
 lowers risk of something being done wrong. This is rarely (if ever) the case for
 other protocols.
 
+
+
+### Can I run multiple inustances of qTox at once?
+
+Yes, to open different profiles, run `qtox -p profile-name` to open a second instance and load `profile-name`. If you want one profile open with multiple windows, see https://github.com/qTox/qTox/blob/master/doc/user_manual_en.md#multi-window-mode
