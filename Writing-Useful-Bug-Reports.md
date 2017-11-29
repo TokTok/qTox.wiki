@@ -1,4 +1,4 @@
-##What To Include
+## What To Include
 _Adapted from the guide in the [textmate/textmate](https://github.com/textmate/textmate/wiki/Writing-Bug-Reports) repository_
 
 A good bug report must include the following four things:
