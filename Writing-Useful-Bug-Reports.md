@@ -26,7 +26,7 @@ If you are using a UNIX-like platform, and your bug involves qTox crashing, some
 
 To acquire a backtrace, you will need to use [gdb](https://www.gnu.org/software/gdb/). You will also need to use the latest debug build of qTox. Debug binaries are available, but you don't have to use them if you know how to compile qTox with debugging symbols included.
 
-####Acquiring The Backtrace
+#### Acquiring The Backtrace
 
 1. Install `qtox-dbg` package if you have installed `qtox`, or `qtox-alpha-dbg`
    if you have installed `qtox-alpha`.
@@ -96,10 +96,10 @@ If you're using multiple embedded images, be sure to include a description for e
 ↑ *Description of Image 2*
 ```
 
-##Misc. Bug Reporting Tips
+## Misc. Bug Reporting Tips
 1. **Always** include text in English. If your English is not very good, you may optionally include text in your native language, so that someone else may attempt to translate it more appropriately for you.
 
-##Misc. Troubleshooting
+## Misc. Troubleshooting
 Some tips for troubleshooting qTox include:
 
 1. Use Echobot for testing audio. If you start a voice/video call with Echobot, it will echo back all audio you send it with a 1-2 second delay. Echobot's ID can be found at [Toxme](https://toxme.io/u/echobot)
