@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-## How do I share my screen?
+### How do I share my screen?
 Currently this is a little hidden in the settings. Select "Desktop" as video source.
 [See this video for how to set it up](https://wiki.tox.chat/_media/users/qtox_screen_share.mp4).
 
