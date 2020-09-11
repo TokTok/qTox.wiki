@@ -1,5 +1,11 @@
 # Frequently Asked Questions
 
+## How do I share my screen?
+Currently this is a little hidden in the settings. Select "Desktop" as video source.
+[See this video for how to set it up](https://wiki.tox.chat/_media/users/qtox_screen_share.mp4).
+
+### How do I start qTox without a password prompt?
+Remove your password by clicking on the profile name, then clicking "remove password". Restart qTox and select "load automatically". Then qTox should start automatically.
 
 ### Boxes instead of the text ("tofu")
 
